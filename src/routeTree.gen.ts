@@ -10,33 +10,451 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CategorySlugRouteImport } from './routes/$categorySlug'
+import { Route as JabalpurRouteImport } from './routes/jabalpur'
+import { Route as LiveRouteImport } from './routes/live'
+import { Route as SearchRouteImport } from './routes/search'
+import { Route as VideosRouteImport } from './routes/videos'
+import { Route as WebStoriesRouteImport } from './routes/web-stories'
+import { Route as AdminIndexRouteImport } from './routes/admin.index'
+import { Route as AdminAdsRouteImport } from './routes/admin.ads'
+import { Route as AdminAuditLogRouteImport } from './routes/admin.audit-log'
+import { Route as AdminCategoriesRouteImport } from './routes/admin.categories'
+import { Route as AdminDashboardRouteImport } from './routes/admin.dashboard'
+import { Route as AdminFooterRouteImport } from './routes/admin.footer'
+import { Route as AdminLocationsRouteImport } from './routes/admin.locations'
+import { Route as AdminLoginRouteImport } from './routes/admin.login'
+import { Route as AdminMediaRouteImport } from './routes/admin.media'
+import { Route as AdminMenusRouteImport } from './routes/admin.menus'
+import { Route as AdminRedirectsRouteImport } from './routes/admin.redirects'
+import { Route as AdminSettingsRouteImport } from './routes/admin.settings'
+import { Route as AdminTagsRouteImport } from './routes/admin.tags'
+import { Route as AdminUsersRouteImport } from './routes/admin.users'
+import { Route as AuthorIdRouteImport } from './routes/author.$id'
+import { Route as JabalpurZoneRouteImport } from './routes/jabalpur.$zone'
+import { Route as NearbySlugRouteImport } from './routes/nearby.$slug'
+import { Route as NewsSlugRouteImport } from './routes/news.$slug'
+import { Route as PPageSlugRouteImport } from './routes/p.$pageSlug'
+import { Route as TagSlugRouteImport } from './routes/tag.$slug'
+import { Route as AdminArticlesIndexRouteImport } from './routes/admin.articles.index'
+import { Route as AdminArticlesNewRouteImport } from './routes/admin.articles.new'
+import { Route as AdminPagesIndexRouteImport } from './routes/admin.pages.index'
+import { Route as JabalpurZoneAreaRouteImport } from './routes/jabalpur.$zone.$area'
+import { Route as AdminArticlesIdEditRouteImport } from './routes/admin.articles.$id.edit'
+import { Route as AdminPagesIdEditRouteImport } from './routes/admin.pages.$id.edit'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CategorySlugRoute = CategorySlugRouteImport.update({
+  id: '/$categorySlug',
+  path: '/$categorySlug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JabalpurRoute = JabalpurRouteImport.update({
+  id: '/jabalpur',
+  path: '/jabalpur',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LiveRoute = LiveRouteImport.update({
+  id: '/live',
+  path: '/live',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideosRoute = VideosRouteImport.update({
+  id: '/videos',
+  path: '/videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebStoriesRoute = WebStoriesRouteImport.update({
+  id: '/web-stories',
+  path: '/web-stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/admin/',
+  path: '/admin/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAdsRoute = AdminAdsRouteImport.update({
+  id: '/admin/ads',
+  path: '/admin/ads',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminAuditLogRoute = AdminAuditLogRouteImport.update({
+  id: '/admin/audit-log',
+  path: '/admin/audit-log',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminCategoriesRoute = AdminCategoriesRouteImport.update({
+  id: '/admin/categories',
+  path: '/admin/categories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminDashboardRoute = AdminDashboardRouteImport.update({
+  id: '/admin/dashboard',
+  path: '/admin/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminFooterRoute = AdminFooterRouteImport.update({
+  id: '/admin/footer',
+  path: '/admin/footer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminLocationsRoute = AdminLocationsRouteImport.update({
+  id: '/admin/locations',
+  path: '/admin/locations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminLoginRoute = AdminLoginRouteImport.update({
+  id: '/admin/login',
+  path: '/admin/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminMediaRoute = AdminMediaRouteImport.update({
+  id: '/admin/media',
+  path: '/admin/media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminMenusRoute = AdminMenusRouteImport.update({
+  id: '/admin/menus',
+  path: '/admin/menus',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRedirectsRoute = AdminRedirectsRouteImport.update({
+  id: '/admin/redirects',
+  path: '/admin/redirects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminSettingsRoute = AdminSettingsRouteImport.update({
+  id: '/admin/settings',
+  path: '/admin/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminTagsRoute = AdminTagsRouteImport.update({
+  id: '/admin/tags',
+  path: '/admin/tags',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminUsersRoute = AdminUsersRouteImport.update({
+  id: '/admin/users',
+  path: '/admin/users',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthorIdRoute = AuthorIdRouteImport.update({
+  id: '/author/$id',
+  path: '/author/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JabalpurZoneRoute = JabalpurZoneRouteImport.update({
+  id: '/$zone',
+  path: '/$zone',
+  getParentRoute: () => JabalpurRoute,
+} as any)
+const NearbySlugRoute = NearbySlugRouteImport.update({
+  id: '/nearby/$slug',
+  path: '/nearby/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewsSlugRoute = NewsSlugRouteImport.update({
+  id: '/news/$slug',
+  path: '/news/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PPageSlugRoute = PPageSlugRouteImport.update({
+  id: '/p/$pageSlug',
+  path: '/p/$pageSlug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TagSlugRoute = TagSlugRouteImport.update({
+  id: '/tag/$slug',
+  path: '/tag/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminArticlesIndexRoute = AdminArticlesIndexRouteImport.update({
+  id: '/admin/articles/',
+  path: '/admin/articles/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminArticlesNewRoute = AdminArticlesNewRouteImport.update({
+  id: '/admin/articles/new',
+  path: '/admin/articles/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPagesIndexRoute = AdminPagesIndexRouteImport.update({
+  id: '/admin/pages/',
+  path: '/admin/pages/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JabalpurZoneAreaRoute = JabalpurZoneAreaRouteImport.update({
+  id: '/$area',
+  path: '/$area',
+  getParentRoute: () => JabalpurZoneRoute,
+} as any)
+const AdminArticlesIdEditRoute = AdminArticlesIdEditRouteImport.update({
+  id: '/admin/articles/$id/edit',
+  path: '/admin/articles/$id/edit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminPagesIdEditRoute = AdminPagesIdEditRouteImport.update({
+  id: '/admin/pages/$id/edit',
+  path: '/admin/pages/$id/edit',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/$categorySlug': typeof CategorySlugRoute
+  '/jabalpur': typeof JabalpurRouteWithChildren
+  '/live': typeof LiveRoute
+  '/search': typeof SearchRoute
+  '/videos': typeof VideosRoute
+  '/web-stories': typeof WebStoriesRoute
+  '/admin/ads': typeof AdminAdsRoute
+  '/admin/audit-log': typeof AdminAuditLogRoute
+  '/admin/categories': typeof AdminCategoriesRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/footer': typeof AdminFooterRoute
+  '/admin/locations': typeof AdminLocationsRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/admin/media': typeof AdminMediaRoute
+  '/admin/menus': typeof AdminMenusRoute
+  '/admin/redirects': typeof AdminRedirectsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/tags': typeof AdminTagsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/author/$id': typeof AuthorIdRoute
+  '/jabalpur/$zone': typeof JabalpurZoneRouteWithChildren
+  '/nearby/$slug': typeof NearbySlugRoute
+  '/news/$slug': typeof NewsSlugRoute
+  '/p/$pageSlug': typeof PPageSlugRoute
+  '/tag/$slug': typeof TagSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/admin/articles/new': typeof AdminArticlesNewRoute
+  '/jabalpur/$zone/$area': typeof JabalpurZoneAreaRoute
+  '/admin/articles/': typeof AdminArticlesIndexRoute
+  '/admin/pages/': typeof AdminPagesIndexRoute
+  '/admin/articles/$id/edit': typeof AdminArticlesIdEditRoute
+  '/admin/pages/$id/edit': typeof AdminPagesIdEditRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/$categorySlug': typeof CategorySlugRoute
+  '/jabalpur': typeof JabalpurRouteWithChildren
+  '/live': typeof LiveRoute
+  '/search': typeof SearchRoute
+  '/videos': typeof VideosRoute
+  '/web-stories': typeof WebStoriesRoute
+  '/admin/ads': typeof AdminAdsRoute
+  '/admin/audit-log': typeof AdminAuditLogRoute
+  '/admin/categories': typeof AdminCategoriesRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/footer': typeof AdminFooterRoute
+  '/admin/locations': typeof AdminLocationsRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/admin/media': typeof AdminMediaRoute
+  '/admin/menus': typeof AdminMenusRoute
+  '/admin/redirects': typeof AdminRedirectsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/tags': typeof AdminTagsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/author/$id': typeof AuthorIdRoute
+  '/jabalpur/$zone': typeof JabalpurZoneRouteWithChildren
+  '/nearby/$slug': typeof NearbySlugRoute
+  '/news/$slug': typeof NewsSlugRoute
+  '/p/$pageSlug': typeof PPageSlugRoute
+  '/tag/$slug': typeof TagSlugRoute
+  '/admin': typeof AdminIndexRoute
+  '/admin/articles/new': typeof AdminArticlesNewRoute
+  '/jabalpur/$zone/$area': typeof JabalpurZoneAreaRoute
+  '/admin/articles': typeof AdminArticlesIndexRoute
+  '/admin/pages': typeof AdminPagesIndexRoute
+  '/admin/articles/$id/edit': typeof AdminArticlesIdEditRoute
+  '/admin/pages/$id/edit': typeof AdminPagesIdEditRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/$categorySlug': typeof CategorySlugRoute
+  '/jabalpur': typeof JabalpurRouteWithChildren
+  '/live': typeof LiveRoute
+  '/search': typeof SearchRoute
+  '/videos': typeof VideosRoute
+  '/web-stories': typeof WebStoriesRoute
+  '/admin/ads': typeof AdminAdsRoute
+  '/admin/audit-log': typeof AdminAuditLogRoute
+  '/admin/categories': typeof AdminCategoriesRoute
+  '/admin/dashboard': typeof AdminDashboardRoute
+  '/admin/footer': typeof AdminFooterRoute
+  '/admin/locations': typeof AdminLocationsRoute
+  '/admin/login': typeof AdminLoginRoute
+  '/admin/media': typeof AdminMediaRoute
+  '/admin/menus': typeof AdminMenusRoute
+  '/admin/redirects': typeof AdminRedirectsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/tags': typeof AdminTagsRoute
+  '/admin/users': typeof AdminUsersRoute
+  '/author/$id': typeof AuthorIdRoute
+  '/jabalpur/$zone': typeof JabalpurZoneRouteWithChildren
+  '/nearby/$slug': typeof NearbySlugRoute
+  '/news/$slug': typeof NewsSlugRoute
+  '/p/$pageSlug': typeof PPageSlugRoute
+  '/tag/$slug': typeof TagSlugRoute
+  '/admin/': typeof AdminIndexRoute
+  '/admin/articles/new': typeof AdminArticlesNewRoute
+  '/jabalpur/$zone/$area': typeof JabalpurZoneAreaRoute
+  '/admin/articles/': typeof AdminArticlesIndexRoute
+  '/admin/pages/': typeof AdminPagesIndexRoute
+  '/admin/articles/$id/edit': typeof AdminArticlesIdEditRoute
+  '/admin/pages/$id/edit': typeof AdminPagesIdEditRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/$categorySlug'
+    | '/jabalpur'
+    | '/live'
+    | '/search'
+    | '/videos'
+    | '/web-stories'
+    | '/admin/ads'
+    | '/admin/audit-log'
+    | '/admin/categories'
+    | '/admin/dashboard'
+    | '/admin/footer'
+    | '/admin/locations'
+    | '/admin/login'
+    | '/admin/media'
+    | '/admin/menus'
+    | '/admin/redirects'
+    | '/admin/settings'
+    | '/admin/tags'
+    | '/admin/users'
+    | '/author/$id'
+    | '/jabalpur/$zone'
+    | '/nearby/$slug'
+    | '/news/$slug'
+    | '/p/$pageSlug'
+    | '/tag/$slug'
+    | '/admin/'
+    | '/admin/articles/new'
+    | '/jabalpur/$zone/$area'
+    | '/admin/articles/'
+    | '/admin/pages/'
+    | '/admin/articles/$id/edit'
+    | '/admin/pages/$id/edit'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/$categorySlug'
+    | '/jabalpur'
+    | '/live'
+    | '/search'
+    | '/videos'
+    | '/web-stories'
+    | '/admin/ads'
+    | '/admin/audit-log'
+    | '/admin/categories'
+    | '/admin/dashboard'
+    | '/admin/footer'
+    | '/admin/locations'
+    | '/admin/login'
+    | '/admin/media'
+    | '/admin/menus'
+    | '/admin/redirects'
+    | '/admin/settings'
+    | '/admin/tags'
+    | '/admin/users'
+    | '/author/$id'
+    | '/jabalpur/$zone'
+    | '/nearby/$slug'
+    | '/news/$slug'
+    | '/p/$pageSlug'
+    | '/tag/$slug'
+    | '/admin'
+    | '/admin/articles/new'
+    | '/jabalpur/$zone/$area'
+    | '/admin/articles'
+    | '/admin/pages'
+    | '/admin/articles/$id/edit'
+    | '/admin/pages/$id/edit'
+  id:
+    | '__root__'
+    | '/'
+    | '/$categorySlug'
+    | '/jabalpur'
+    | '/live'
+    | '/search'
+    | '/videos'
+    | '/web-stories'
+    | '/admin/ads'
+    | '/admin/audit-log'
+    | '/admin/categories'
+    | '/admin/dashboard'
+    | '/admin/footer'
+    | '/admin/locations'
+    | '/admin/login'
+    | '/admin/media'
+    | '/admin/menus'
+    | '/admin/redirects'
+    | '/admin/settings'
+    | '/admin/tags'
+    | '/admin/users'
+    | '/author/$id'
+    | '/jabalpur/$zone'
+    | '/nearby/$slug'
+    | '/news/$slug'
+    | '/p/$pageSlug'
+    | '/tag/$slug'
+    | '/admin/'
+    | '/admin/articles/new'
+    | '/jabalpur/$zone/$area'
+    | '/admin/articles/'
+    | '/admin/pages/'
+    | '/admin/articles/$id/edit'
+    | '/admin/pages/$id/edit'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CategorySlugRoute: typeof CategorySlugRoute
+  JabalpurRoute: typeof JabalpurRouteWithChildren
+  LiveRoute: typeof LiveRoute
+  SearchRoute: typeof SearchRoute
+  VideosRoute: typeof VideosRoute
+  WebStoriesRoute: typeof WebStoriesRoute
+  AdminAdsRoute: typeof AdminAdsRoute
+  AdminAuditLogRoute: typeof AdminAuditLogRoute
+  AdminCategoriesRoute: typeof AdminCategoriesRoute
+  AdminDashboardRoute: typeof AdminDashboardRoute
+  AdminFooterRoute: typeof AdminFooterRoute
+  AdminLocationsRoute: typeof AdminLocationsRoute
+  AdminLoginRoute: typeof AdminLoginRoute
+  AdminMediaRoute: typeof AdminMediaRoute
+  AdminMenusRoute: typeof AdminMenusRoute
+  AdminRedirectsRoute: typeof AdminRedirectsRoute
+  AdminSettingsRoute: typeof AdminSettingsRoute
+  AdminTagsRoute: typeof AdminTagsRoute
+  AdminUsersRoute: typeof AdminUsersRoute
+  AuthorIdRoute: typeof AuthorIdRoute
+  NearbySlugRoute: typeof NearbySlugRoute
+  NewsSlugRoute: typeof NewsSlugRoute
+  PPageSlugRoute: typeof PPageSlugRoute
+  TagSlugRoute: typeof TagSlugRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  AdminArticlesNewRoute: typeof AdminArticlesNewRoute
+  AdminArticlesIndexRoute: typeof AdminArticlesIndexRoute
+  AdminPagesIndexRoute: typeof AdminPagesIndexRoute
+  AdminArticlesIdEditRoute: typeof AdminArticlesIdEditRoute
+  AdminPagesIdEditRoute: typeof AdminPagesIdEditRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +466,289 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$categorySlug': {
+      id: '/$categorySlug'
+      path: '/$categorySlug'
+      fullPath: '/$categorySlug'
+      preLoaderRoute: typeof CategorySlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jabalpur': {
+      id: '/jabalpur'
+      path: '/jabalpur'
+      fullPath: '/jabalpur'
+      preLoaderRoute: typeof JabalpurRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/live': {
+      id: '/live'
+      path: '/live'
+      fullPath: '/live'
+      preLoaderRoute: typeof LiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/videos': {
+      id: '/videos'
+      path: '/videos'
+      fullPath: '/videos'
+      preLoaderRoute: typeof VideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/web-stories': {
+      id: '/web-stories'
+      path: '/web-stories'
+      fullPath: '/web-stories'
+      preLoaderRoute: typeof WebStoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/': {
+      id: '/admin/'
+      path: '/admin'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/ads': {
+      id: '/admin/ads'
+      path: '/admin/ads'
+      fullPath: '/admin/ads'
+      preLoaderRoute: typeof AdminAdsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/audit-log': {
+      id: '/admin/audit-log'
+      path: '/admin/audit-log'
+      fullPath: '/admin/audit-log'
+      preLoaderRoute: typeof AdminAuditLogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/categories': {
+      id: '/admin/categories'
+      path: '/admin/categories'
+      fullPath: '/admin/categories'
+      preLoaderRoute: typeof AdminCategoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/dashboard': {
+      id: '/admin/dashboard'
+      path: '/admin/dashboard'
+      fullPath: '/admin/dashboard'
+      preLoaderRoute: typeof AdminDashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/footer': {
+      id: '/admin/footer'
+      path: '/admin/footer'
+      fullPath: '/admin/footer'
+      preLoaderRoute: typeof AdminFooterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/locations': {
+      id: '/admin/locations'
+      path: '/admin/locations'
+      fullPath: '/admin/locations'
+      preLoaderRoute: typeof AdminLocationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/login': {
+      id: '/admin/login'
+      path: '/admin/login'
+      fullPath: '/admin/login'
+      preLoaderRoute: typeof AdminLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/media': {
+      id: '/admin/media'
+      path: '/admin/media'
+      fullPath: '/admin/media'
+      preLoaderRoute: typeof AdminMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/menus': {
+      id: '/admin/menus'
+      path: '/admin/menus'
+      fullPath: '/admin/menus'
+      preLoaderRoute: typeof AdminMenusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/redirects': {
+      id: '/admin/redirects'
+      path: '/admin/redirects'
+      fullPath: '/admin/redirects'
+      preLoaderRoute: typeof AdminRedirectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/settings': {
+      id: '/admin/settings'
+      path: '/admin/settings'
+      fullPath: '/admin/settings'
+      preLoaderRoute: typeof AdminSettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/tags': {
+      id: '/admin/tags'
+      path: '/admin/tags'
+      fullPath: '/admin/tags'
+      preLoaderRoute: typeof AdminTagsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/users': {
+      id: '/admin/users'
+      path: '/admin/users'
+      fullPath: '/admin/users'
+      preLoaderRoute: typeof AdminUsersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/author/$id': {
+      id: '/author/$id'
+      path: '/author/$id'
+      fullPath: '/author/$id'
+      preLoaderRoute: typeof AuthorIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jabalpur/$zone': {
+      id: '/jabalpur/$zone'
+      path: '/$zone'
+      fullPath: '/jabalpur/$zone'
+      preLoaderRoute: typeof JabalpurZoneRouteImport
+      parentRoute: typeof JabalpurRoute
+    }
+    '/nearby/$slug': {
+      id: '/nearby/$slug'
+      path: '/nearby/$slug'
+      fullPath: '/nearby/$slug'
+      preLoaderRoute: typeof NearbySlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/news/$slug': {
+      id: '/news/$slug'
+      path: '/news/$slug'
+      fullPath: '/news/$slug'
+      preLoaderRoute: typeof NewsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/p/$pageSlug': {
+      id: '/p/$pageSlug'
+      path: '/p/$pageSlug'
+      fullPath: '/p/$pageSlug'
+      preLoaderRoute: typeof PPageSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tag/$slug': {
+      id: '/tag/$slug'
+      path: '/tag/$slug'
+      fullPath: '/tag/$slug'
+      preLoaderRoute: typeof TagSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/articles/': {
+      id: '/admin/articles/'
+      path: '/admin/articles'
+      fullPath: '/admin/articles/'
+      preLoaderRoute: typeof AdminArticlesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/articles/new': {
+      id: '/admin/articles/new'
+      path: '/admin/articles/new'
+      fullPath: '/admin/articles/new'
+      preLoaderRoute: typeof AdminArticlesNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/pages/': {
+      id: '/admin/pages/'
+      path: '/admin/pages'
+      fullPath: '/admin/pages/'
+      preLoaderRoute: typeof AdminPagesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jabalpur/$zone/$area': {
+      id: '/jabalpur/$zone/$area'
+      path: '/$area'
+      fullPath: '/jabalpur/$zone/$area'
+      preLoaderRoute: typeof JabalpurZoneAreaRouteImport
+      parentRoute: typeof JabalpurZoneRoute
+    }
+    '/admin/articles/$id/edit': {
+      id: '/admin/articles/$id/edit'
+      path: '/admin/articles/$id/edit'
+      fullPath: '/admin/articles/$id/edit'
+      preLoaderRoute: typeof AdminArticlesIdEditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/pages/$id/edit': {
+      id: '/admin/pages/$id/edit'
+      path: '/admin/pages/$id/edit'
+      fullPath: '/admin/pages/$id/edit'
+      preLoaderRoute: typeof AdminPagesIdEditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
+interface JabalpurZoneRouteChildren {
+  JabalpurZoneAreaRoute: typeof JabalpurZoneAreaRoute
+}
+
+const JabalpurZoneRouteChildren: JabalpurZoneRouteChildren = {
+  JabalpurZoneAreaRoute: JabalpurZoneAreaRoute,
+}
+
+const JabalpurZoneRouteWithChildren = JabalpurZoneRoute._addFileChildren(
+  JabalpurZoneRouteChildren,
+)
+
+interface JabalpurRouteChildren {
+  JabalpurZoneRoute: typeof JabalpurZoneRouteWithChildren
+}
+
+const JabalpurRouteChildren: JabalpurRouteChildren = {
+  JabalpurZoneRoute: JabalpurZoneRouteWithChildren,
+}
+
+const JabalpurRouteWithChildren = JabalpurRoute._addFileChildren(
+  JabalpurRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CategorySlugRoute: CategorySlugRoute,
+  JabalpurRoute: JabalpurRouteWithChildren,
+  LiveRoute: LiveRoute,
+  SearchRoute: SearchRoute,
+  VideosRoute: VideosRoute,
+  WebStoriesRoute: WebStoriesRoute,
+  AdminAdsRoute: AdminAdsRoute,
+  AdminAuditLogRoute: AdminAuditLogRoute,
+  AdminCategoriesRoute: AdminCategoriesRoute,
+  AdminDashboardRoute: AdminDashboardRoute,
+  AdminFooterRoute: AdminFooterRoute,
+  AdminLocationsRoute: AdminLocationsRoute,
+  AdminLoginRoute: AdminLoginRoute,
+  AdminMediaRoute: AdminMediaRoute,
+  AdminMenusRoute: AdminMenusRoute,
+  AdminRedirectsRoute: AdminRedirectsRoute,
+  AdminSettingsRoute: AdminSettingsRoute,
+  AdminTagsRoute: AdminTagsRoute,
+  AdminUsersRoute: AdminUsersRoute,
+  AuthorIdRoute: AuthorIdRoute,
+  NearbySlugRoute: NearbySlugRoute,
+  NewsSlugRoute: NewsSlugRoute,
+  PPageSlugRoute: PPageSlugRoute,
+  TagSlugRoute: TagSlugRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  AdminArticlesNewRoute: AdminArticlesNewRoute,
+  AdminArticlesIndexRoute: AdminArticlesIndexRoute,
+  AdminPagesIndexRoute: AdminPagesIndexRoute,
+  AdminArticlesIdEditRoute: AdminArticlesIdEditRoute,
+  AdminPagesIdEditRoute: AdminPagesIdEditRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
