@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PublicLayout } from "@/components/public-layout";
+import { StaticPageView } from "@/components/simple-pages";
 
 export const Route = createFileRoute("/p/$pageSlug")({
   component: () => (
     <PublicLayout>
-      <h1 className="font-display text-2xl font-bold text-foreground">पेज</h1>
+      <StaticPageView />
     </PublicLayout>
   ),
 });

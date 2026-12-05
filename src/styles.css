@@ -144,6 +144,15 @@
     border-color: var(--color-border);
   }
 
+  @keyframes ticker {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
   body {
     background-color: var(--color-news-bg);
     color: var(--color-foreground);

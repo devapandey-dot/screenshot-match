@@ -211,6 +211,13 @@ export interface ArticleListParams {
   tagSlug?: string;
   search?: string;
   status?: ArticleStatus;
+  authorId?: string;
+  isBreaking?: boolean;
+  isFeatured?: boolean;
+  isTrending?: boolean;
+  excludeId?: string;
+  publishAfter?: string;
+  sort?: "latest" | "views";
   page?: number;
   pageSize?: number;
 }

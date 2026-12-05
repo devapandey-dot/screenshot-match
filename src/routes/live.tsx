@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PublicLayout } from "@/components/public-layout";
+import { LivePage } from "@/components/simple-pages";
 
 export const Route = createFileRoute("/live")({
   component: () => (
     <PublicLayout>
-      <h1 className="font-display text-2xl font-bold text-foreground">लाइव</h1>
+      <LivePage />
     </PublicLayout>
   ),
 });

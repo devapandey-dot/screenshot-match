@@ -15,19 +15,19 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
+    <div className="flex min-h-screen items-center justify-center bg-news-bg px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+        <h1 className="font-display text-7xl font-bold text-primary">404</h1>
+        <h2 className="mt-4 font-display text-xl font-bold text-foreground">पेज नहीं मिला</h2>
+        <p className="mt-2 text-sm text-news-muted">
+          आप जो पेज ढूंढ रहे हैं, वह मौजूद नहीं है या हटा दिया गया है।
         </p>
         <div className="mt-6">
           <Link
             to="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            className="inline-flex items-center justify-center rounded bg-primary px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-primary-dark"
           >
-            Go home
+            होम पर जाएं
           </Link>
         </div>
       </div>
@@ -43,13 +43,13 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
+    <div className="flex min-h-screen items-center justify-center bg-news-bg px-4">
       <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
+        <h1 className="font-display text-xl font-bold text-foreground">
+          यह पेज लोड नहीं हो सका
         </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+        <p className="mt-2 text-sm text-news-muted">
+          हमारी तरफ से कुछ गड़बड़ हुई। कृपया दोबारा कोशिश करें या होम पर जाएं।
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -57,15 +57,15 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
               router.invalidate();
               reset();
             }}
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            className="inline-flex items-center justify-center rounded bg-primary px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-primary-dark"
           >
-            Try again
+            दोबारा कोशिश करें
           </button>
           <a
             href="/"
-            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+            className="inline-flex items-center justify-center rounded border border-news-line bg-news-surface px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:bg-brand-soft"
           >
-            Go home
+            होम पर जाएं
           </a>
         </div>
       </div>

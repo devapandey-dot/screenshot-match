@@ -26,6 +26,12 @@ function listArticles(params: ArticleListParams = {}) {
     if (params.categorySlug && article.categoryId !== category?.id) return false;
     if (params.tagSlug && !tag?.id) return false;
     if (params.tagSlug && !article.tagIds.includes(tag.id)) return false;
+    if (params.authorId && article.authorId !== params.authorId) return false;
+    if (params.excludeId && article.id === params.excludeId) return false;
+    if (params.isBreaking !== undefined && article.flags.isBreaking !== params.isBreaking) return false;
+    if (params.isFeatured !== undefined && article.flags.isFeatured !== params.isFeatured) return false;
+    if (params.isTrending !== undefined && article.flags.isTrending !== params.isTrending) return false;
+    if (params.publishAfter && article.publishAt < params.publishAfter) return false;
     if (search && !`${article.title} ${article.excerpt}`.toLocaleLowerCase("hi").includes(search)) {
       return false;
     }
@@ -36,8 +42,15 @@ function listArticles(params: ArticleListParams = {}) {
     return true;
   });
 
+  const sorted = [...filtered];
+  if (params.sort === "views") {
+    sorted.sort((a, b) => b.views - a.views);
+  } else {
+    sorted.sort((a, b) => b.publishAt.localeCompare(a.publishAt));
+  }
+
   return mockResponse({
-    items: filtered.slice((page - 1) * pageSize, page * pageSize),
+    items: sorted.slice((page - 1) * pageSize, page * pageSize),
     total: filtered.length,
     page,
     pageSize,
