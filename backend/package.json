@@ -1,0 +1,11 @@
+{
+  "name": "jbp-news-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Node.js REST API backend for JB Jabalpur Breaking News & CMS",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  }
+}

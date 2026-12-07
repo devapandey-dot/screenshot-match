@@ -1,0 +1,4008 @@
+{
+  "articles": [
+    {
+      "id": "article-01",
+      "title": "राइट टाउन में सुबह के समय बदला यातायात मार्ग",
+      "slug": "wright-town-morning-traffic-route-update",
+      "oldSlugs": [],
+      "excerpt": "शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।</p>"
+      },
+      "categoryId": "cat-trending",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-wright-town"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-transport"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-10-27T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-1/1200/675",
+        "alt": "राइट टाउन में सुबह के समय बदला यातायात मार्ग",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": true,
+        "isFeatured": true,
+        "isTrending": true
+      },
+      "views": 840,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "राइट टाउन में सुबह के समय बदला यातायात मार्ग | जबलपुर ब्रेकिंग",
+        "metaDescription": "शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "राइट टाउन में सुबह के समय बदला यातायात मार्ग",
+          "description": "शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-1/1200/675"
+        },
+        "twitter": {
+          "title": "राइट टाउन में सुबह के समय बदला यातायात मार्ग",
+          "description": "शहर के व्यस्त हिस्से में सुबह की आवाजाही सुगम रखने के लिए यातायात व्यवस्था में बदलाव किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-1/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 74
+    },
+    {
+      "id": "article-02",
+      "title": "नेपियर टाउन में चोरी की शिकायत, जांच में जुटी पुलिस",
+      "slug": "napier-town-theft-complaint-police-investigation",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।</p>"
+      },
+      "categoryId": "cat-crime",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-napier-town"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-police",
+        "tag-public-safety"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-10-28T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-2/1200/675",
+        "alt": "नेपियर टाउन में चोरी की शिकायत, जांच में जुटी पुलिस",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 1103,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "नेपियर टाउन में चोरी की शिकायत, जांच में जुटी पुलिस | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "नेपियर टाउन में चोरी की शिकायत, जांच में जुटी पुलिस",
+          "description": "स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-2/1200/675"
+        },
+        "twitter": {
+          "title": "नेपियर टाउन में चोरी की शिकायत, जांच में जुटी पुलिस",
+          "description": "स्थानीय निवासियों की शिकायत के बाद पुलिस ने मौके की जानकारी जुटाकर जांच शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-2/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 75
+    },
+    {
+      "id": "article-03",
+      "title": "रानीताल में स्थानीय कलाकारों की शाम",
+      "slug": "ranital-local-artists-evening",
+      "oldSlugs": [],
+      "excerpt": "शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।</p>"
+      },
+      "categoryId": "cat-entertainment",
+      "location": {
+        "zoneId": "zone-cantt",
+        "areaId": "cantt-ranital"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-culture",
+        "tag-festival"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-10-29T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-3/1200/675",
+        "alt": "रानीताल में स्थानीय कलाकारों की शाम",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 1366,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "रानीताल में स्थानीय कलाकारों की शाम | जबलपुर ब्रेकिंग",
+        "metaDescription": "शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "रानीताल में स्थानीय कलाकारों की शाम",
+          "description": "शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-3/1200/675"
+        },
+        "twitter": {
+          "title": "रानीताल में स्थानीय कलाकारों की शाम",
+          "description": "शहर के कलाकारों ने संगीत और रंगमंच की प्रस्तुतियों के साथ दर्शकों को जोड़ा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-3/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 76
+    },
+    {
+      "id": "article-04",
+      "title": "ग्वारीघाट मार्ग पर सुरक्षा जांच के बाद यातायात बहाल",
+      "slug": "gwarighat-road-safety-check-traffic-restored",
+      "oldSlugs": [],
+      "excerpt": "सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।</p>"
+      },
+      "categoryId": "cat-accident",
+      "location": {
+        "zoneId": "zone-south",
+        "areaId": "south-gwarighat"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-public-safety"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-10-30T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-4/1200/675",
+        "alt": "ग्वारीघाट मार्ग पर सुरक्षा जांच के बाद यातायात बहाल",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 1629,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "ग्वारीघाट मार्ग पर सुरक्षा जांच के बाद यातायात बहाल | जबलपुर ब्रेकिंग",
+        "metaDescription": "सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "ग्वारीघाट मार्ग पर सुरक्षा जांच के बाद यातायात बहाल",
+          "description": "सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-4/1200/675"
+        },
+        "twitter": {
+          "title": "ग्वारीघाट मार्ग पर सुरक्षा जांच के बाद यातायात बहाल",
+          "description": "सुरक्षा जांच पूरी होने के बाद मार्ग पर वाहनों की आवाजाही सामान्य कर दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-4/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 77
+    },
+    {
+      "id": "article-05",
+      "title": "नागरिक सुविधाओं पर वार्ड बैठक में उठे सवाल",
+      "slug": "ward-meeting-civic-services-questions",
+      "oldSlugs": [],
+      "excerpt": "बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।</p>"
+      },
+      "categoryId": "cat-politics",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-civil-lines"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-municipal",
+        "tag-civic"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-10-31T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-5/1200/675",
+        "alt": "नागरिक सुविधाओं पर वार्ड बैठक में उठे सवाल",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 1892,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "नागरिक सुविधाओं पर वार्ड बैठक में उठे सवाल | जबलपुर ब्रेकिंग",
+        "metaDescription": "बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "नागरिक सुविधाओं पर वार्ड बैठक में उठे सवाल",
+          "description": "बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-5/1200/675"
+        },
+        "twitter": {
+          "title": "नागरिक सुविधाओं पर वार्ड बैठक में उठे सवाल",
+          "description": "बैठक में सफाई, पेयजल और सड़क मरम्मत से जुड़ी स्थानीय प्राथमिकताओं पर चर्चा हुई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-5/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 78
+    },
+    {
+      "id": "article-06",
+      "title": "गढ़ा की स्कूल टीम ने जिला स्तरीय मुकाबला जीता",
+      "slug": "garha-school-team-wins-district-match",
+      "oldSlugs": [],
+      "excerpt": "स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।</p>"
+      },
+      "categoryId": "cat-sports",
+      "location": {
+        "zoneId": "zone-south",
+        "areaId": "south-garha"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-sports",
+        "tag-students"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-01T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-6/1200/675",
+        "alt": "गढ़ा की स्कूल टीम ने जिला स्तरीय मुकाबला जीता",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 2155,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "गढ़ा की स्कूल टीम ने जिला स्तरीय मुकाबला जीता | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "गढ़ा की स्कूल टीम ने जिला स्तरीय मुकाबला जीता",
+          "description": "स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-6/1200/675"
+        },
+        "twitter": {
+          "title": "गढ़ा की स्कूल टीम ने जिला स्तरीय मुकाबला जीता",
+          "description": "स्कूल की टीम ने शानदार तालमेल दिखाते हुए जिला स्तरीय प्रतियोगिता में जीत दर्ज की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-6/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 79
+    },
+    {
+      "id": "article-07",
+      "title": "गोरखपुर में विद्यार्थियों के लिए प्रवेश सहायता शिविर",
+      "slug": "gorakhpur-student-admission-help-camp",
+      "oldSlugs": [],
+      "excerpt": "शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।</p>"
+      },
+      "categoryId": "cat-education",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-gorakhpur"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-education",
+        "tag-students"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-02T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-7/1200/675",
+        "alt": "गोरखपुर में विद्यार्थियों के लिए प्रवेश सहायता शिविर",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 2418,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "गोरखपुर में विद्यार्थियों के लिए प्रवेश सहायता शिविर | जबलपुर ब्रेकिंग",
+        "metaDescription": "शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "गोरखपुर में विद्यार्थियों के लिए प्रवेश सहायता शिविर",
+          "description": "शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-7/1200/675"
+        },
+        "twitter": {
+          "title": "गोरखपुर में विद्यार्थियों के लिए प्रवेश सहायता शिविर",
+          "description": "शिविर में विद्यार्थियों को आवेदन प्रक्रिया और जरूरी दस्तावेजों की जानकारी दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-7/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 80
+    },
+    {
+      "id": "article-08",
+      "title": "सदर बाज़ार में सप्ताहांत ग्राहकों की बढ़ी आवाजाही",
+      "slug": "sadar-market-weekend-footfall-rises",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।</p>"
+      },
+      "categoryId": "cat-business",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-sadar"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-market",
+        "tag-civic"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-03T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-8/1200/675",
+        "alt": "सदर बाज़ार में सप्ताहांत ग्राहकों की बढ़ी आवाजाही",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 2681,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "सदर बाज़ार में सप्ताहांत ग्राहकों की बढ़ी आवाजाही | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "सदर बाज़ार में सप्ताहांत ग्राहकों की बढ़ी आवाजाही",
+          "description": "स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-8/1200/675"
+        },
+        "twitter": {
+          "title": "सदर बाज़ार में सप्ताहांत ग्राहकों की बढ़ी आवाजाही",
+          "description": "स्थानीय दुकानदारों के मुताबिक सप्ताहांत पर खरीदारी के लिए अधिक लोग बाजार पहुंचे।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-8/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 81
+    },
+    {
+      "id": "article-09",
+      "title": "हनुमानताल में उत्सव की तैयारियों को लेकर बैठक",
+      "slug": "hanumantal-festival-preparations-meeting",
+      "oldSlugs": [],
+      "excerpt": "आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।</p>"
+      },
+      "categoryId": "cat-religion",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-hanumantal"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-municipal",
+        "tag-festival"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-04T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-9/1200/675",
+        "alt": "हनुमानताल में उत्सव की तैयारियों को लेकर बैठक",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": true,
+        "isTrending": false
+      },
+      "views": 2944,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "हनुमानताल में उत्सव की तैयारियों को लेकर बैठक | जबलपुर ब्रेकिंग",
+        "metaDescription": "आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "हनुमानताल में उत्सव की तैयारियों को लेकर बैठक",
+          "description": "आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-9/1200/675"
+        },
+        "twitter": {
+          "title": "हनुमानताल में उत्सव की तैयारियों को लेकर बैठक",
+          "description": "आयोजन से पहले सफाई, रोशनी और भीड़ प्रबंधन की व्यवस्थाओं पर चर्चा की गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-9/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 82
+    },
+    {
+      "id": "article-10",
+      "title": "बरगी के आसपास घूमने लायक सात प्राकृतिक ठिकाने",
+      "slug": "seven-natural-getaways-near-bargi",
+      "oldSlugs": [],
+      "excerpt": "बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।</p>"
+      },
+      "categoryId": "cat-web-stories",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-bargi",
+      "tagIds": [
+        "tag-weather",
+        "tag-environment"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-05T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-10/1200/675",
+        "alt": "बरगी के आसपास घूमने लायक सात प्राकृतिक ठिकाने",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 3207,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "बरगी के आसपास घूमने लायक सात प्राकृतिक ठिकाने | जबलपुर ब्रेकिंग",
+        "metaDescription": "बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "बरगी के आसपास घूमने लायक सात प्राकृतिक ठिकाने",
+          "description": "बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-10/1200/675"
+        },
+        "twitter": {
+          "title": "बरगी के आसपास घूमने लायक सात प्राकृतिक ठिकाने",
+          "description": "बरगी और आसपास के इलाकों की हरियाली और जलाशयों से जुड़े आकर्षक ठिकानों पर एक नज़र।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-10/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 83
+    },
+    {
+      "id": "article-11",
+      "title": "मदन महल स्टेशन के पास पार्किंग व्यवस्था में बदलाव",
+      "slug": "madan-mahal-station-parking-arrangement-update",
+      "oldSlugs": [],
+      "excerpt": "यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।</p>"
+      },
+      "categoryId": "cat-trending",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-madan-mahal"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-transport"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-06T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-11/1200/675",
+        "alt": "मदन महल स्टेशन के पास पार्किंग व्यवस्था में बदलाव",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": true,
+        "isFeatured": false,
+        "isTrending": true
+      },
+      "views": 3470,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "मदन महल स्टेशन के पास पार्किंग व्यवस्था में बदलाव | जबलपुर ब्रेकिंग",
+        "metaDescription": "यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "मदन महल स्टेशन के पास पार्किंग व्यवस्था में बदलाव",
+          "description": "यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-11/1200/675"
+        },
+        "twitter": {
+          "title": "मदन महल स्टेशन के पास पार्किंग व्यवस्था में बदलाव",
+          "description": "यात्रियों की सुविधा के लिए स्टेशन के आसपास पार्किंग और पिक-अप व्यवस्था को नए सिरे से तय किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-11/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 84
+    },
+    {
+      "id": "article-12",
+      "title": "घमापुर में वाहन चोरी के मामले में पूछताछ जारी",
+      "slug": "ghamapur-vehicle-theft-inquiry-continues",
+      "oldSlugs": [],
+      "excerpt": "वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।</p>"
+      },
+      "categoryId": "cat-crime",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-ghamapur"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-police",
+        "tag-public-safety"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-07T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-12/1200/675",
+        "alt": "घमापुर में वाहन चोरी के मामले में पूछताछ जारी",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 3733,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "घमापुर में वाहन चोरी के मामले में पूछताछ जारी | जबलपुर ब्रेकिंग",
+        "metaDescription": "वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "घमापुर में वाहन चोरी के मामले में पूछताछ जारी",
+          "description": "वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-12/1200/675"
+        },
+        "twitter": {
+          "title": "घमापुर में वाहन चोरी के मामले में पूछताछ जारी",
+          "description": "वाहन चोरी की शिकायत मिलने के बाद पुलिस आसपास के इलाकों से जानकारी जुटा रही है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-12/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 85
+    },
+    {
+      "id": "article-13",
+      "title": "कटंगा में बच्चों के लिए खुला नाट्य कार्यशाला मंच",
+      "slug": "katanga-children-theatre-workshop",
+      "oldSlugs": [],
+      "excerpt": "कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।</p>"
+      },
+      "categoryId": "cat-entertainment",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-katanga"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-culture",
+        "tag-students"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-08T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-13/1200/675",
+        "alt": "कटंगा में बच्चों के लिए खुला नाट्य कार्यशाला मंच",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 3996,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "कटंगा में बच्चों के लिए खुला नाट्य कार्यशाला मंच | जबलपुर ब्रेकिंग",
+        "metaDescription": "कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "कटंगा में बच्चों के लिए खुला नाट्य कार्यशाला मंच",
+          "description": "कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-13/1200/675"
+        },
+        "twitter": {
+          "title": "कटंगा में बच्चों के लिए खुला नाट्य कार्यशाला मंच",
+          "description": "कार्यशाला में बच्चों ने अभिनय, कहानी और मंच प्रस्तुति की बुनियादी बातें सीखीं।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-13/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 86
+    },
+    {
+      "id": "article-14",
+      "title": "अधारताल चौराहे पर सड़क सुरक्षा जागरूकता अभियान",
+      "slug": "adhartal-intersection-road-safety-campaign",
+      "oldSlugs": [],
+      "excerpt": "अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।</p>"
+      },
+      "categoryId": "cat-accident",
+      "location": {
+        "zoneId": "zone-south",
+        "areaId": "south-adhartal"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-public-safety"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-09T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-14/1200/675",
+        "alt": "अधारताल चौराहे पर सड़क सुरक्षा जागरूकता अभियान",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 4259,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "अधारताल चौराहे पर सड़क सुरक्षा जागरूकता अभियान | जबलपुर ब्रेकिंग",
+        "metaDescription": "अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "अधारताल चौराहे पर सड़क सुरक्षा जागरूकता अभियान",
+          "description": "अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-14/1200/675"
+        },
+        "twitter": {
+          "title": "अधारताल चौराहे पर सड़क सुरक्षा जागरूकता अभियान",
+          "description": "अभियान के दौरान वाहन चालकों को हेलमेट, संकेतों और सुरक्षित गति के बारे में जागरूक किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-14/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 87
+    },
+    {
+      "id": "article-15",
+      "title": "रांझी क्षेत्र की पेयजल समस्या पर जनप्रतिनिधियों से चर्चा",
+      "slug": "ranjhi-water-supply-issue-discussion",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।</p>"
+      },
+      "categoryId": "cat-politics",
+      "location": {
+        "zoneId": "zone-east",
+        "areaId": "east-ranjhi"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-municipal",
+        "tag-civic"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-10T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-15/1200/675",
+        "alt": "रांझी क्षेत्र की पेयजल समस्या पर जनप्रतिनिधियों से चर्चा",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 4522,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "रांझी क्षेत्र की पेयजल समस्या पर जनप्रतिनिधियों से चर्चा | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "रांझी क्षेत्र की पेयजल समस्या पर जनप्रतिनिधियों से चर्चा",
+          "description": "स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-15/1200/675"
+        },
+        "twitter": {
+          "title": "रांझी क्षेत्र की पेयजल समस्या पर जनप्रतिनिधियों से चर्चा",
+          "description": "स्थानीय लोगों ने नियमित जलापूर्ति की मांग रखी और समाधान के लिए विभागीय बैठक की जानकारी दी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-15/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 88
+    },
+    {
+      "id": "article-16",
+      "title": "विजय नगर के खिलाड़ियों ने संभागीय प्रतियोगिता में पदक जीते",
+      "slug": "vijay-nagar-athletes-medals-divisional-event",
+      "oldSlugs": [],
+      "excerpt": "क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।</p>"
+      },
+      "categoryId": "cat-sports",
+      "location": {
+        "zoneId": "zone-cantt",
+        "areaId": "cantt-vijay-nagar"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-sports",
+        "tag-students"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-11T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-16/1200/675",
+        "alt": "विजय नगर के खिलाड़ियों ने संभागीय प्रतियोगिता में पदक जीते",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 4785,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "विजय नगर के खिलाड़ियों ने संभागीय प्रतियोगिता में पदक जीते | जबलपुर ब्रेकिंग",
+        "metaDescription": "क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "विजय नगर के खिलाड़ियों ने संभागीय प्रतियोगिता में पदक जीते",
+          "description": "क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-16/1200/675"
+        },
+        "twitter": {
+          "title": "विजय नगर के खिलाड़ियों ने संभागीय प्रतियोगिता में पदक जीते",
+          "description": "क्षेत्र के खिलाड़ियों ने अलग-अलग स्पर्धाओं में पदक जीतकर शहर का नाम रोशन किया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-16/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 89
+    },
+    {
+      "id": "article-17",
+      "title": "रिछाई के विद्यार्थियों के लिए विज्ञान प्रदर्शनी",
+      "slug": "richhai-students-science-exhibition",
+      "oldSlugs": [],
+      "excerpt": "प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।</p>"
+      },
+      "categoryId": "cat-education",
+      "location": {
+        "zoneId": "zone-east",
+        "areaId": "east-richhai"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-education",
+        "tag-environment",
+        "tag-students"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-12T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-17/1200/675",
+        "alt": "रिछाई के विद्यार्थियों के लिए विज्ञान प्रदर्शनी",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": true,
+        "isTrending": false
+      },
+      "views": 5048,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "रिछाई के विद्यार्थियों के लिए विज्ञान प्रदर्शनी | जबलपुर ब्रेकिंग",
+        "metaDescription": "प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "रिछाई के विद्यार्थियों के लिए विज्ञान प्रदर्शनी",
+          "description": "प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-17/1200/675"
+        },
+        "twitter": {
+          "title": "रिछाई के विद्यार्थियों के लिए विज्ञान प्रदर्शनी",
+          "description": "प्रदर्शनी में विद्यार्थियों ने पर्यावरण, ऊर्जा और रोजमर्रा की तकनीक पर मॉडल प्रस्तुत किए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-17/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 90
+    },
+    {
+      "id": "article-18",
+      "title": "बलदेवबाग के व्यापारियों ने बाजार सफाई पर रखी बात",
+      "slug": "baldevbagh-traders-market-cleanliness",
+      "oldSlugs": [],
+      "excerpt": "व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।</p>"
+      },
+      "categoryId": "cat-business",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-baldevbagh"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-market",
+        "tag-civic"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-13T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-18/1200/675",
+        "alt": "बलदेवबाग के व्यापारियों ने बाजार सफाई पर रखी बात",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 5311,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "बलदेवबाग के व्यापारियों ने बाजार सफाई पर रखी बात | जबलपुर ब्रेकिंग",
+        "metaDescription": "व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "बलदेवबाग के व्यापारियों ने बाजार सफाई पर रखी बात",
+          "description": "व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-18/1200/675"
+        },
+        "twitter": {
+          "title": "बलदेवबाग के व्यापारियों ने बाजार सफाई पर रखी बात",
+          "description": "व्यापारियों ने कचरा संग्रह और बाजार की नियमित सफाई के लिए बेहतर व्यवस्था की मांग की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-18/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 91
+    },
+    {
+      "id": "article-19",
+      "title": "ग्वारीघाट में घाटों की सफाई और रोशनी की तैयारी",
+      "slug": "gwarighat-ghat-cleaning-lighting-arrangements",
+      "oldSlugs": [],
+      "excerpt": "आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।</p>"
+      },
+      "categoryId": "cat-religion",
+      "location": {
+        "zoneId": "zone-south",
+        "areaId": "south-gwarighat"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-municipal",
+        "tag-festival"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-14T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-19/1200/675",
+        "alt": "ग्वारीघाट में घाटों की सफाई और रोशनी की तैयारी",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 5574,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "ग्वारीघाट में घाटों की सफाई और रोशनी की तैयारी | जबलपुर ब्रेकिंग",
+        "metaDescription": "आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "ग्वारीघाट में घाटों की सफाई और रोशनी की तैयारी",
+          "description": "आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-19/1200/675"
+        },
+        "twitter": {
+          "title": "ग्वारीघाट में घाटों की सफाई और रोशनी की तैयारी",
+          "description": "आगामी आयोजन को देखते हुए घाट क्षेत्र में सफाई और रोशनी की व्यवस्थाओं का निरीक्षण किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-19/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 92
+    },
+    {
+      "id": "article-20",
+      "title": "पाटन के आसपास बारिश के बाद दिखे पांच खूबसूरत नज़ारे",
+      "slug": "five-scenic-spots-after-rain-near-patan",
+      "oldSlugs": [],
+      "excerpt": "बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।</p>"
+      },
+      "categoryId": "cat-web-stories",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-patan",
+      "tagIds": [
+        "tag-weather",
+        "tag-environment"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-15T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-20/1200/675",
+        "alt": "पाटन के आसपास बारिश के बाद दिखे पांच खूबसूरत नज़ारे",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 5837,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "पाटन के आसपास बारिश के बाद दिखे पांच खूबसूरत नज़ारे | जबलपुर ब्रेकिंग",
+        "metaDescription": "बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "पाटन के आसपास बारिश के बाद दिखे पांच खूबसूरत नज़ारे",
+          "description": "बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-20/1200/675"
+        },
+        "twitter": {
+          "title": "पाटन के आसपास बारिश के बाद दिखे पांच खूबसूरत नज़ारे",
+          "description": "बारिश के बाद पाटन और आसपास के ग्रामीण इलाकों में हरियाली और जलधाराओं का सुंदर नज़ारा दिखा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-20/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 93
+    },
+    {
+      "id": "article-21",
+      "title": "सिविल लाइंस में सुबह की सैर के लिए सुरक्षित मार्ग तय",
+      "slug": "civil-lines-morning-walk-safe-route",
+      "oldSlugs": [],
+      "excerpt": "सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।</p>"
+      },
+      "categoryId": "cat-trending",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-civil-lines"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-public-safety"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-16T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-21/1200/675",
+        "alt": "सिविल लाइंस में सुबह की सैर के लिए सुरक्षित मार्ग तय",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": true,
+        "isFeatured": false,
+        "isTrending": true
+      },
+      "views": 6100,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "सिविल लाइंस में सुबह की सैर के लिए सुरक्षित मार्ग तय | जबलपुर ब्रेकिंग",
+        "metaDescription": "सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "सिविल लाइंस में सुबह की सैर के लिए सुरक्षित मार्ग तय",
+          "description": "सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-21/1200/675"
+        },
+        "twitter": {
+          "title": "सिविल लाइंस में सुबह की सैर के लिए सुरक्षित मार्ग तय",
+          "description": "सुबह टहलने वालों की सुविधा को देखते हुए प्रमुख रास्तों पर संकेत और सुरक्षित पार-पथ चिह्नित किए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-21/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 94
+    },
+    {
+      "id": "article-22",
+      "title": "गोहलपुर में ऑनलाइन ठगी की शिकायत पर जांच",
+      "slug": "gohalpur-online-fraud-complaint-inquiry",
+      "oldSlugs": [],
+      "excerpt": "शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।</p>"
+      },
+      "categoryId": "cat-crime",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-gohalpur"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-police",
+        "tag-public-safety"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-17T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-22/1200/675",
+        "alt": "गोहलपुर में ऑनलाइन ठगी की शिकायत पर जांच",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 6363,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "गोहलपुर में ऑनलाइन ठगी की शिकायत पर जांच | जबलपुर ब्रेकिंग",
+        "metaDescription": "शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "गोहलपुर में ऑनलाइन ठगी की शिकायत पर जांच",
+          "description": "शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-22/1200/675"
+        },
+        "twitter": {
+          "title": "गोहलपुर में ऑनलाइन ठगी की शिकायत पर जांच",
+          "description": "शिकायतकर्ता से जानकारी लेकर पुलिस ने डिजिटल लेनदेन से जुड़े तथ्यों की पड़ताल शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-22/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 95
+    },
+    {
+      "id": "article-23",
+      "title": "मदन महल में लोक संगीत कार्यक्रम को मिला अच्छा प्रतिसाद",
+      "slug": "madan-mahal-folk-music-program-response",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।</p>"
+      },
+      "categoryId": "cat-entertainment",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-madan-mahal"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-culture",
+        "tag-festival"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-18T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-23/1200/675",
+        "alt": "मदन महल में लोक संगीत कार्यक्रम को मिला अच्छा प्रतिसाद",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 6626,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "मदन महल में लोक संगीत कार्यक्रम को मिला अच्छा प्रतिसाद | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "मदन महल में लोक संगीत कार्यक्रम को मिला अच्छा प्रतिसाद",
+          "description": "स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-23/1200/675"
+        },
+        "twitter": {
+          "title": "मदन महल में लोक संगीत कार्यक्रम को मिला अच्छा प्रतिसाद",
+          "description": "स्थानीय कलाकारों की प्रस्तुतियों में लोक धुनों और शहर की सांस्कृतिक पहचान की झलक देखने को मिली।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-23/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 96
+    },
+    {
+      "id": "article-24",
+      "title": "खमरिया मार्ग पर मरम्मत के दौरान वाहनों की धीमी रफ्तार",
+      "slug": "khamaria-road-repair-slow-traffic",
+      "oldSlugs": [],
+      "excerpt": "सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।</p>"
+      },
+      "categoryId": "cat-accident",
+      "location": {
+        "zoneId": "zone-east",
+        "areaId": "east-khamaria"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-transport"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-19T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-24/1200/675",
+        "alt": "खमरिया मार्ग पर मरम्मत के दौरान वाहनों की धीमी रफ्तार",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 6889,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "खमरिया मार्ग पर मरम्मत के दौरान वाहनों की धीमी रफ्तार | जबलपुर ब्रेकिंग",
+        "metaDescription": "सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "खमरिया मार्ग पर मरम्मत के दौरान वाहनों की धीमी रफ्तार",
+          "description": "सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-24/1200/675"
+        },
+        "twitter": {
+          "title": "खमरिया मार्ग पर मरम्मत के दौरान वाहनों की धीमी रफ्तार",
+          "description": "सड़क मरम्मत के चलते कुछ समय के लिए वाहनों की रफ्तार धीमी रही और यात्रियों को वैकल्पिक रास्ते सुझाए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-24/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 97
+    },
+    {
+      "id": "article-25",
+      "title": "शास्त्री ब्रिज क्षेत्र के विकास कार्यों की समीक्षा",
+      "slug": "shastri-bridge-area-development-review",
+      "oldSlugs": [],
+      "excerpt": "समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।</p>"
+      },
+      "categoryId": "cat-politics",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-shastri-bridge"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-municipal",
+        "tag-civic"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-20T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-25/1200/675",
+        "alt": "शास्त्री ब्रिज क्षेत्र के विकास कार्यों की समीक्षा",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": true,
+        "isTrending": false
+      },
+      "views": 7152,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "शास्त्री ब्रिज क्षेत्र के विकास कार्यों की समीक्षा | जबलपुर ब्रेकिंग",
+        "metaDescription": "समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "शास्त्री ब्रिज क्षेत्र के विकास कार्यों की समीक्षा",
+          "description": "समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-25/1200/675"
+        },
+        "twitter": {
+          "title": "शास्त्री ब्रिज क्षेत्र के विकास कार्यों की समीक्षा",
+          "description": "समीक्षा बैठक में सड़क, नाली और पैदल यात्रियों की सुविधाओं से जुड़े कामों की प्रगति देखी गई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-25/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 98
+    },
+    {
+      "id": "article-26",
+      "title": "उखरी की युवा टीम ने फुटबॉल लीग में दर्ज की जीत",
+      "slug": "ukhri-youth-team-football-league-win",
+      "oldSlugs": [],
+      "excerpt": "उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।</p>"
+      },
+      "categoryId": "cat-sports",
+      "location": {
+        "zoneId": "zone-cantt",
+        "areaId": "cantt-ukhri"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-sports",
+        "tag-students"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-21T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-26/1200/675",
+        "alt": "उखरी की युवा टीम ने फुटबॉल लीग में दर्ज की जीत",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 7415,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "उखरी की युवा टीम ने फुटबॉल लीग में दर्ज की जीत | जबलपुर ब्रेकिंग",
+        "metaDescription": "उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "उखरी की युवा टीम ने फुटबॉल लीग में दर्ज की जीत",
+          "description": "उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-26/1200/675"
+        },
+        "twitter": {
+          "title": "उखरी की युवा टीम ने फुटबॉल लीग में दर्ज की जीत",
+          "description": "उखरी की टीम ने तेज खेल और मजबूत रक्षा के दम पर स्थानीय फुटबॉल लीग का मुकाबला अपने नाम किया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-26/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 74
+    },
+    {
+      "id": "article-27",
+      "title": "चेरीताल स्कूल में करियर मार्गदर्शन सत्र",
+      "slug": "cherital-school-career-guidance-session",
+      "oldSlugs": [],
+      "excerpt": "विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।</p>"
+      },
+      "categoryId": "cat-education",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-cherital"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-education",
+        "tag-students"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-22T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-27/1200/675",
+        "alt": "चेरीताल स्कूल में करियर मार्गदर्शन सत्र",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 7678,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "चेरीताल स्कूल में करियर मार्गदर्शन सत्र | जबलपुर ब्रेकिंग",
+        "metaDescription": "विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "चेरीताल स्कूल में करियर मार्गदर्शन सत्र",
+          "description": "विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-27/1200/675"
+        },
+        "twitter": {
+          "title": "चेरीताल स्कूल में करियर मार्गदर्शन सत्र",
+          "description": "विशेषज्ञों ने विद्यार्थियों से पढ़ाई की योजना, कौशल और आगे के विकल्पों पर बातचीत की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-27/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 75
+    },
+    {
+      "id": "article-28",
+      "title": "सुहागी के छोटे कारोबारों में त्योहार से पहले रौनक",
+      "slug": "suhagi-small-businesses-festival-season",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।</p>"
+      },
+      "categoryId": "cat-business",
+      "location": {
+        "zoneId": "zone-east",
+        "areaId": "east-suhagi"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-market",
+        "tag-festival"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-23T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-28/1200/675",
+        "alt": "सुहागी के छोटे कारोबारों में त्योहार से पहले रौनक",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 7941,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "सुहागी के छोटे कारोबारों में त्योहार से पहले रौनक | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "सुहागी के छोटे कारोबारों में त्योहार से पहले रौनक",
+          "description": "स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-28/1200/675"
+        },
+        "twitter": {
+          "title": "सुहागी के छोटे कारोबारों में त्योहार से पहले रौनक",
+          "description": "स्थानीय दुकानों में त्योहार से पहले सजावट और घरेलू सामान की खरीदारी बढ़ने लगी है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-28/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 76
+    },
+    {
+      "id": "article-29",
+      "title": "गुप्तेश्वर मंदिर क्षेत्र में भीड़ प्रबंधन की व्यवस्था",
+      "slug": "gupteshwar-temple-crowd-management",
+      "oldSlugs": [],
+      "excerpt": "श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।</p>"
+      },
+      "categoryId": "cat-religion",
+      "location": {
+        "zoneId": "zone-cantt",
+        "areaId": "cantt-gupteshwar"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-public-safety",
+        "tag-festival"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-24T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-29/1200/675",
+        "alt": "गुप्तेश्वर मंदिर क्षेत्र में भीड़ प्रबंधन की व्यवस्था",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 8204,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "गुप्तेश्वर मंदिर क्षेत्र में भीड़ प्रबंधन की व्यवस्था | जबलपुर ब्रेकिंग",
+        "metaDescription": "श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "गुप्तेश्वर मंदिर क्षेत्र में भीड़ प्रबंधन की व्यवस्था",
+          "description": "श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-29/1200/675"
+        },
+        "twitter": {
+          "title": "गुप्तेश्वर मंदिर क्षेत्र में भीड़ प्रबंधन की व्यवस्था",
+          "description": "श्रद्धालुओं की सुविधा के लिए प्रवेश, निकास और पैदल आवाजाही के रास्तों को व्यवस्थित किया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-29/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 77
+    },
+    {
+      "id": "article-30",
+      "title": "शहपुरा की झीलों और पहाड़ियों पर दिखी सर्दियों की धूप",
+      "slug": "winter-sunshine-lakes-hills-near-shahpura",
+      "oldSlugs": [],
+      "excerpt": "सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।</p>"
+      },
+      "categoryId": "cat-web-stories",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-shahpura",
+      "tagIds": [
+        "tag-weather",
+        "tag-environment"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-25T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-30/1200/675",
+        "alt": "शहपुरा की झीलों और पहाड़ियों पर दिखी सर्दियों की धूप",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 8467,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "शहपुरा की झीलों और पहाड़ियों पर दिखी सर्दियों की धूप | जबलपुर ब्रेकिंग",
+        "metaDescription": "सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "शहपुरा की झीलों और पहाड़ियों पर दिखी सर्दियों की धूप",
+          "description": "सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-30/1200/675"
+        },
+        "twitter": {
+          "title": "शहपुरा की झीलों और पहाड़ियों पर दिखी सर्दियों की धूप",
+          "description": "सर्दियों की साफ सुबह में शहपुरा के आसपास की झीलों और पहाड़ियों पर पर्यटकों की आवाजाही रही।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-30/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 78
+    },
+    {
+      "id": "article-31",
+      "title": "सदर में शाम के व्यस्त समय के लिए नई यातायात योजना",
+      "slug": "sadar-evening-peak-traffic-plan",
+      "oldSlugs": [],
+      "excerpt": "व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।</p>"
+      },
+      "categoryId": "cat-trending",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-sadar"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-transport"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-26T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-31/1200/675",
+        "alt": "सदर में शाम के व्यस्त समय के लिए नई यातायात योजना",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": true,
+        "isFeatured": false,
+        "isTrending": true
+      },
+      "views": 8730,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "सदर में शाम के व्यस्त समय के लिए नई यातायात योजना | जबलपुर ब्रेकिंग",
+        "metaDescription": "व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "सदर में शाम के व्यस्त समय के लिए नई यातायात योजना",
+          "description": "व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-31/1200/675"
+        },
+        "twitter": {
+          "title": "सदर में शाम के व्यस्त समय के लिए नई यातायात योजना",
+          "description": "व्यस्त समय में जाम कम करने के लिए प्रमुख मोड़ों पर यातायात संकेत और मार्गदर्शन बढ़ाया गया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-31/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 79
+    },
+    {
+      "id": "article-32",
+      "title": "हनुमानताल इलाके में मारपीट की सूचना, पुलिस ने दर्ज किए बयान",
+      "slug": "hanumantal-assault-report-police-statements",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।</p>"
+      },
+      "categoryId": "cat-crime",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-hanumantal"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-police",
+        "tag-public-safety"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-27T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-32/1200/675",
+        "alt": "हनुमानताल इलाके में मारपीट की सूचना, पुलिस ने दर्ज किए बयान",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "published",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 8993,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "हनुमानताल इलाके में मारपीट की सूचना, पुलिस ने दर्ज किए बयान | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "हनुमानताल इलाके में मारपीट की सूचना, पुलिस ने दर्ज किए बयान",
+          "description": "स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-32/1200/675"
+        },
+        "twitter": {
+          "title": "हनुमानताल इलाके में मारपीट की सूचना, पुलिस ने दर्ज किए बयान",
+          "description": "स्थानीय विवाद की सूचना पर पुलिस ने संबंधित लोगों के बयान दर्ज कर मामले की जांच शुरू की।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-32/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 80
+    },
+    {
+      "id": "article-33",
+      "title": "सिविल लाइंस में खुले मंच पर कविता और संगीत की प्रस्तुतियां",
+      "slug": "civil-lines-open-stage-poetry-music",
+      "oldSlugs": [],
+      "excerpt": "खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।</p>"
+      },
+      "categoryId": "cat-entertainment",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-civil-lines"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-culture",
+        "tag-festival"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-11-28T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-33/1200/675",
+        "alt": "सिविल लाइंस में खुले मंच पर कविता और संगीत की प्रस्तुतियां",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "scheduled",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": true,
+        "isTrending": false
+      },
+      "views": 9256,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "सिविल लाइंस में खुले मंच पर कविता और संगीत की प्रस्तुतियां | जबलपुर ब्रेकिंग",
+        "metaDescription": "खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "सिविल लाइंस में खुले मंच पर कविता और संगीत की प्रस्तुतियां",
+          "description": "खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-33/1200/675"
+        },
+        "twitter": {
+          "title": "सिविल लाइंस में खुले मंच पर कविता और संगीत की प्रस्तुतियां",
+          "description": "खुले मंच पर शहर के नए और अनुभवी कलाकारों ने कविता, संगीत और कहानी सुनाई।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-33/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 81
+    },
+    {
+      "id": "article-34",
+      "title": "तिलवारा पुल के पास सावधानी संकेत बढ़ाए गए",
+      "slug": "tilwara-bridge-safety-signs-added",
+      "oldSlugs": [],
+      "excerpt": "यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।</p>"
+      },
+      "categoryId": "cat-accident",
+      "location": {
+        "zoneId": "zone-south",
+        "areaId": "south-tilwara"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-traffic",
+        "tag-public-safety"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-11-29T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-34/1200/675",
+        "alt": "तिलवारा पुल के पास सावधानी संकेत बढ़ाए गए",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "scheduled",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 9519,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "तिलवारा पुल के पास सावधानी संकेत बढ़ाए गए | जबलपुर ब्रेकिंग",
+        "metaDescription": "यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "तिलवारा पुल के पास सावधानी संकेत बढ़ाए गए",
+          "description": "यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-34/1200/675"
+        },
+        "twitter": {
+          "title": "तिलवारा पुल के पास सावधानी संकेत बढ़ाए गए",
+          "description": "यात्रियों की सुरक्षा के लिए पुल के पास चेतावनी संकेत और रात में दिखाई देने वाले चिन्ह लगाए गए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-34/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 82
+    },
+    {
+      "id": "article-35",
+      "title": "बड़ा फुहारा क्षेत्र के बाजार सुधार पर चर्चा",
+      "slug": "bada-fuhara-market-improvement-discussion",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।</p>"
+      },
+      "categoryId": "cat-politics",
+      "location": {
+        "zoneId": "zone-north",
+        "areaId": "north-bada-fuhara"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-market",
+        "tag-civic"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-11-30T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-35/1200/675",
+        "alt": "बड़ा फुहारा क्षेत्र के बाजार सुधार पर चर्चा",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "pending",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 9782,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "बड़ा फुहारा क्षेत्र के बाजार सुधार पर चर्चा | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "बड़ा फुहारा क्षेत्र के बाजार सुधार पर चर्चा",
+          "description": "स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-35/1200/675"
+        },
+        "twitter": {
+          "title": "बड़ा फुहारा क्षेत्र के बाजार सुधार पर चर्चा",
+          "description": "स्थानीय व्यापारियों और निवासियों ने बाजार में पैदल रास्ते, सफाई और पार्किंग सुधार पर सुझाव दिए।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-35/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 83
+    },
+    {
+      "id": "article-36",
+      "title": "रानीताल स्टेडियम में युवा खिलाड़ियों का अभ्यास शिविर",
+      "slug": "ranital-stadium-youth-training-camp",
+      "oldSlugs": [],
+      "excerpt": "अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।</p>"
+      },
+      "categoryId": "cat-sports",
+      "location": {
+        "zoneId": "zone-cantt",
+        "areaId": "cantt-ranital"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-sports",
+        "tag-students"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-12-01T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-36/1200/675",
+        "alt": "रानीताल स्टेडियम में युवा खिलाड़ियों का अभ्यास शिविर",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "pending",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 10045,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "रानीताल स्टेडियम में युवा खिलाड़ियों का अभ्यास शिविर | जबलपुर ब्रेकिंग",
+        "metaDescription": "अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "रानीताल स्टेडियम में युवा खिलाड़ियों का अभ्यास शिविर",
+          "description": "अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-36/1200/675"
+        },
+        "twitter": {
+          "title": "रानीताल स्टेडियम में युवा खिलाड़ियों का अभ्यास शिविर",
+          "description": "अभ्यास शिविर में युवाओं को फिटनेस, खेल तकनीक और टीमवर्क का प्रशिक्षण दिया जा रहा है।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-36/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 84
+    },
+    {
+      "id": "article-37",
+      "title": "राइट टाउन में पुस्तकालय ने शुरू की परीक्षा तैयारी कक्षा",
+      "slug": "wright-town-library-exam-preparation-class",
+      "oldSlugs": [],
+      "excerpt": "पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।</p>"
+      },
+      "categoryId": "cat-education",
+      "location": {
+        "zoneId": "zone-west",
+        "areaId": "west-wright-town"
+      },
+      "nearbyAreaId": null,
+      "tagIds": [
+        "tag-education",
+        "tag-students"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-12-02T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-37/1200/675",
+        "alt": "राइट टाउन में पुस्तकालय ने शुरू की परीक्षा तैयारी कक्षा",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "draft",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 10308,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "राइट टाउन में पुस्तकालय ने शुरू की परीक्षा तैयारी कक्षा | जबलपुर ब्रेकिंग",
+        "metaDescription": "पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "राइट टाउन में पुस्तकालय ने शुरू की परीक्षा तैयारी कक्षा",
+          "description": "पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-37/1200/675"
+        },
+        "twitter": {
+          "title": "राइट टाउन में पुस्तकालय ने शुरू की परीक्षा तैयारी कक्षा",
+          "description": "पुस्तकालय की नई कक्षा में विद्यार्थियों को अध्ययन सामग्री और मार्गदर्शन उपलब्ध कराया जाएगा।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-37/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 85
+    },
+    {
+      "id": "article-38",
+      "title": "पनागर मंडी में सब्जियों की आवक से बाजार को सहारा",
+      "slug": "panagar-market-produce-arrivals-support-trade",
+      "oldSlugs": [],
+      "excerpt": "स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।</p>"
+      },
+      "categoryId": "cat-business",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-panagar",
+      "tagIds": [
+        "tag-market",
+        "tag-environment"
+      ],
+      "authorId": "author-crime-desk",
+      "publishAt": "2026-12-03T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-38/1200/675",
+        "alt": "पनागर मंडी में सब्जियों की आवक से बाजार को सहारा",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "draft",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 10571,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "पनागर मंडी में सब्जियों की आवक से बाजार को सहारा | जबलपुर ब्रेकिंग",
+        "metaDescription": "स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "पनागर मंडी में सब्जियों की आवक से बाजार को सहारा",
+          "description": "स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-38/1200/675"
+        },
+        "twitter": {
+          "title": "पनागर मंडी में सब्जियों की आवक से बाजार को सहारा",
+          "description": "स्थानीय मंडी में ताजी उपज की आवक बढ़ने से खरीदारों और छोटे कारोबारियों को विकल्प मिले।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-38/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 86
+    },
+    {
+      "id": "article-39",
+      "title": "मझौली में सामुदायिक आयोजन से पहले सफाई अभियान",
+      "slug": "majholi-community-event-cleanup-drive",
+      "oldSlugs": [],
+      "excerpt": "आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।</p>"
+      },
+      "categoryId": "cat-religion",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-majholi",
+      "tagIds": [
+        "tag-civic",
+        "tag-festival"
+      ],
+      "authorId": "author-culture-desk",
+      "publishAt": "2026-12-04T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-39/1200/675",
+        "alt": "मझौली में सामुदायिक आयोजन से पहले सफाई अभियान",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "unpublished",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 10834,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "मझौली में सामुदायिक आयोजन से पहले सफाई अभियान | जबलपुर ब्रेकिंग",
+        "metaDescription": "आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "मझौली में सामुदायिक आयोजन से पहले सफाई अभियान",
+          "description": "आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-39/1200/675"
+        },
+        "twitter": {
+          "title": "मझौली में सामुदायिक आयोजन से पहले सफाई अभियान",
+          "description": "आयोजन स्थल और आसपास की गलियों में सफाई के लिए स्थानीय लोगों ने सामूहिक अभियान चलाया।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-39/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 87
+    },
+    {
+      "id": "article-40",
+      "title": "कुंडम के आसपास मानसून में घूमने के छह रास्ते",
+      "slug": "six-monsoon-routes-around-kundam",
+      "oldSlugs": [],
+      "excerpt": "कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।",
+      "content": {
+        "json": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।"
+                }
+              ]
+            }
+          ]
+        },
+        "html": "<p>कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।</p>"
+      },
+      "categoryId": "cat-web-stories",
+      "location": {
+        "zoneId": null,
+        "areaId": null
+      },
+      "nearbyAreaId": "nearby-kundam",
+      "tagIds": [
+        "tag-weather",
+        "tag-environment"
+      ],
+      "authorId": "author-city-desk",
+      "publishAt": "2026-12-05T02:00:00.000Z",
+      "featuredImage": {
+        "url": "https://picsum.photos/seed/jabalpur-breaking-40/1200/675",
+        "alt": "कुंडम के आसपास मानसून में घूमने के छह रास्ते",
+        "caption": "जबलपुर की स्थानीय खबर"
+      },
+      "status": "archived",
+      "flags": {
+        "isBreaking": false,
+        "isFeatured": false,
+        "isTrending": false
+      },
+      "views": 11097,
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "कुंडम के आसपास मानसून में घूमने के छह रास्ते | जबलपुर ब्रेकिंग",
+        "metaDescription": "कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "कुंडम के आसपास मानसून में घूमने के छह रास्ते",
+          "description": "कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-40/1200/675"
+        },
+        "twitter": {
+          "title": "कुंडम के आसपास मानसून में घूमने के छह रास्ते",
+          "description": "कुंडम के आसपास के जंगल, झरने और ग्रामीण रास्ते प्रकृति प्रेमियों के लिए खास अनुभव देते हैं।",
+          "image": "https://picsum.photos/seed/jabalpur-breaking-40/1200/675"
+        }
+      },
+      "links": [],
+      "seoScore": 88
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-trending",
+      "name": "ट्रेंडिंग",
+      "slug": "trending",
+      "order": 1,
+      "showOnHome": true,
+      "color": "#D10000"
+    },
+    {
+      "id": "cat-crime",
+      "name": "अपराध",
+      "slug": "apradh",
+      "order": 2,
+      "showOnHome": true,
+      "color": "#8F0000"
+    },
+    {
+      "id": "cat-entertainment",
+      "name": "मनोरंजन",
+      "slug": "manoranjan",
+      "order": 3,
+      "showOnHome": true,
+      "color": "#A23A47"
+    },
+    {
+      "id": "cat-accident",
+      "name": "दुर्घटना",
+      "slug": "durghatna",
+      "order": 4,
+      "showOnHome": true,
+      "color": "#C76C24"
+    },
+    {
+      "id": "cat-politics",
+      "name": "राजनीति",
+      "slug": "rajniti",
+      "order": 5,
+      "showOnHome": true,
+      "color": "#345D8A"
+    },
+    {
+      "id": "cat-sports",
+      "name": "खेल",
+      "slug": "khel",
+      "order": 6,
+      "showOnHome": true,
+      "color": "#287A58"
+    },
+    {
+      "id": "cat-education",
+      "name": "शिक्षा",
+      "slug": "shiksha",
+      "order": 7,
+      "showOnHome": true,
+      "color": "#66519A"
+    },
+    {
+      "id": "cat-business",
+      "name": "कारोबार",
+      "slug": "karobar",
+      "order": 8,
+      "showOnHome": true,
+      "color": "#8B6B22"
+    },
+    {
+      "id": "cat-religion",
+      "name": "धर्म",
+      "slug": "dharm",
+      "order": 9,
+      "showOnHome": true,
+      "color": "#A34E2D"
+    },
+    {
+      "id": "cat-web-stories",
+      "name": "वेब स्टोरीज़",
+      "slug": "web-stories",
+      "order": 10,
+      "showOnHome": true,
+      "color": "#315F70"
+    }
+  ],
+  "locations": [
+    {
+      "id": "jabalpur",
+      "name": "जबलपुर",
+      "slug": "jabalpur",
+      "type": "city",
+      "parentId": null,
+      "order": 0,
+      "isActive": true
+    },
+    {
+      "id": "zone-west",
+      "name": "जबलपुर पश्चिम",
+      "slug": "west",
+      "type": "zone",
+      "parentId": "jabalpur",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "west-napier-town",
+      "name": "नेपियर टाउन",
+      "slug": "napier-town",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "west-wright-town",
+      "name": "राइट टाउन",
+      "slug": "wright-town",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "west-civil-lines",
+      "name": "सिविल लाइंस",
+      "slug": "civil-lines",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "west-sadar",
+      "name": "सदर",
+      "slug": "sadar",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "west-madan-mahal",
+      "name": "मदन महल",
+      "slug": "madan-mahal",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "west-shastri-bridge",
+      "name": "शास्त्री ब्रिज",
+      "slug": "shastri-bridge",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "west-katanga",
+      "name": "कटंगा",
+      "slug": "katanga",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 7,
+      "isActive": true
+    },
+    {
+      "id": "west-baldevbagh",
+      "name": "बलदेवबाग",
+      "slug": "baldevbagh",
+      "type": "area",
+      "parentId": "zone-west",
+      "order": 8,
+      "isActive": true
+    },
+    {
+      "id": "zone-north",
+      "name": "जबलपुर उत्तर",
+      "slug": "north",
+      "type": "zone",
+      "parentId": "jabalpur",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "north-gorakhpur",
+      "name": "गोरखपुर",
+      "slug": "gorakhpur",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "north-ghamapur",
+      "name": "घमापुर",
+      "slug": "ghamapur",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "north-hanumantal",
+      "name": "हनुमानताल",
+      "slug": "hanumantal",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "north-gohalpur",
+      "name": "गोहलपुर",
+      "slug": "gohalpur",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "north-cherital",
+      "name": "चेरीताल",
+      "slug": "cherital",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "north-bada-fuhara",
+      "name": "बड़ा फुहारा",
+      "slug": "bada-fuhara",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "north-andherdev",
+      "name": "अंधेरदेव",
+      "slug": "andherdev",
+      "type": "area",
+      "parentId": "zone-north",
+      "order": 7,
+      "isActive": true
+    },
+    {
+      "id": "zone-east",
+      "name": "जबलपुर पूर्व",
+      "slug": "east",
+      "type": "zone",
+      "parentId": "jabalpur",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "east-ranjhi",
+      "name": "रांझी",
+      "slug": "ranjhi",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "east-khamaria",
+      "name": "खमरिया",
+      "slug": "khamaria",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "east-vehicle-factory-area",
+      "name": "व्हीकल फैक्ट्री क्षेत्र",
+      "slug": "vehicle-factory-area",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "east-gun-carriage-factory-area",
+      "name": "गन कैरिज फैक्ट्री क्षेत्र",
+      "slug": "gun-carriage-factory-area",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "east-richhai",
+      "name": "रिछाई",
+      "slug": "richhai",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "east-suhagi",
+      "name": "सुहागी",
+      "slug": "suhagi",
+      "type": "area",
+      "parentId": "zone-east",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "zone-cantt",
+      "name": "जबलपुर कैंट",
+      "slug": "cantt",
+      "type": "zone",
+      "parentId": "jabalpur",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "cantt-yadav-colony",
+      "name": "यादव कॉलोनी",
+      "slug": "yadav-colony",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "cantt-shanti-nagar",
+      "name": "शांति नगर",
+      "slug": "shanti-nagar",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "cantt-sanjeevani-nagar",
+      "name": "संजीवनी नगर",
+      "slug": "sanjeevani-nagar",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "cantt-vijay-nagar",
+      "name": "विजय नगर",
+      "slug": "vijay-nagar",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "cantt-ukhri",
+      "name": "उखरी",
+      "slug": "ukhri",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "cantt-prem-nagar",
+      "name": "प्रेम नगर",
+      "slug": "prem-nagar",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "cantt-gupteshwar",
+      "name": "गुप्तेश्वर",
+      "slug": "gupteshwar",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 7,
+      "isActive": true
+    },
+    {
+      "id": "cantt-ranital",
+      "name": "रानीताल",
+      "slug": "ranital",
+      "type": "area",
+      "parentId": "zone-cantt",
+      "order": 8,
+      "isActive": true
+    },
+    {
+      "id": "zone-south",
+      "name": "जबलपुर दक्षिण",
+      "slug": "south",
+      "type": "zone",
+      "parentId": "jabalpur",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "south-garha",
+      "name": "गढ़ा",
+      "slug": "garha",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "south-adhartal",
+      "name": "अधारताल",
+      "slug": "adhartal",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "south-kanchghar",
+      "name": "कंचघर",
+      "slug": "kanchghar",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "south-bilhari",
+      "name": "बिलहरी",
+      "slug": "bilhari",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "south-maharajpur",
+      "name": "महाराजपुर",
+      "slug": "maharajpur",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "south-dhanvantari-nagar",
+      "name": "धनवंतरी नगर",
+      "slug": "dhanvantari-nagar",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "south-tilwara",
+      "name": "तिलवारा",
+      "slug": "tilwara",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 7,
+      "isActive": true
+    },
+    {
+      "id": "south-tilhari",
+      "name": "तिलहरी",
+      "slug": "tilhari",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 8,
+      "isActive": true
+    },
+    {
+      "id": "south-gwarighat",
+      "name": "ग्वारीघाट",
+      "slug": "gwarighat",
+      "type": "area",
+      "parentId": "zone-south",
+      "order": 9,
+      "isActive": true
+    },
+    {
+      "id": "nearby-kundam",
+      "name": "कुंडम",
+      "slug": "kundam",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "id": "nearby-patan",
+      "name": "पाटन",
+      "slug": "patan",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "id": "nearby-majholi",
+      "name": "मझौली",
+      "slug": "majholi",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 3,
+      "isActive": true
+    },
+    {
+      "id": "nearby-shahpura",
+      "name": "शहपुरा",
+      "slug": "shahpura",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 4,
+      "isActive": true
+    },
+    {
+      "id": "nearby-panagar",
+      "name": "पनागर",
+      "slug": "panagar",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 5,
+      "isActive": true
+    },
+    {
+      "id": "nearby-sihora",
+      "name": "सिहोरा",
+      "slug": "sihora",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 6,
+      "isActive": true
+    },
+    {
+      "id": "nearby-bargi",
+      "name": "बरगी",
+      "slug": "bargi",
+      "type": "nearby",
+      "parentId": "jabalpur",
+      "order": 7,
+      "isActive": true
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag-police",
+      "name": "पुलिस",
+      "slug": "police"
+    },
+    {
+      "id": "tag-traffic",
+      "name": "यातायात",
+      "slug": "traffic"
+    },
+    {
+      "id": "tag-municipal",
+      "name": "नगर निगम",
+      "slug": "municipal-corporation"
+    },
+    {
+      "id": "tag-education",
+      "name": "शिक्षा",
+      "slug": "education"
+    },
+    {
+      "id": "tag-health",
+      "name": "स्वास्थ्य",
+      "slug": "health"
+    },
+    {
+      "id": "tag-culture",
+      "name": "संस्कृति",
+      "slug": "culture"
+    },
+    {
+      "id": "tag-sports",
+      "name": "खेल",
+      "slug": "sports"
+    },
+    {
+      "id": "tag-market",
+      "name": "बाज़ार",
+      "slug": "market"
+    },
+    {
+      "id": "tag-weather",
+      "name": "मौसम",
+      "slug": "weather"
+    },
+    {
+      "id": "tag-civic",
+      "name": "नागरिक सुविधा",
+      "slug": "civic-issue"
+    },
+    {
+      "id": "tag-public-safety",
+      "name": "जन सुरक्षा",
+      "slug": "public-safety"
+    },
+    {
+      "id": "tag-festival",
+      "name": "आयोजन",
+      "slug": "festival"
+    },
+    {
+      "id": "tag-environment",
+      "name": "पर्यावरण",
+      "slug": "environment"
+    },
+    {
+      "id": "tag-students",
+      "name": "विद्यार्थी",
+      "slug": "students"
+    },
+    {
+      "id": "tag-transport",
+      "name": "परिवहन",
+      "slug": "transport"
+    }
+  ],
+  "authors": [
+    {
+      "id": "author-city-desk",
+      "displayName": "शहर डेस्क",
+      "slug": "city-desk",
+      "avatarUrl": null,
+      "bio": "जबलपुर शहर की स्थानीय खबरों पर नज़र।",
+      "role": "स्थानीय समाचार डेस्क"
+    },
+    {
+      "id": "author-crime-desk",
+      "displayName": "अपराध डेस्क",
+      "slug": "crime-desk",
+      "avatarUrl": null,
+      "bio": "शहर की सार्वजनिक सुरक्षा और अपराध से जुड़ी खबरें।",
+      "role": "समाचार डेस्क"
+    },
+    {
+      "id": "author-civic-desk",
+      "displayName": "नागरिक डेस्क",
+      "slug": "civic-desk",
+      "avatarUrl": null,
+      "bio": "नागरिक सुविधाओं, शिक्षा और कारोबार की स्थानीय खबरें।",
+      "role": "समाचार डेस्क"
+    },
+    {
+      "id": "author-culture-desk",
+      "displayName": "संस्कृति डेस्क",
+      "slug": "culture-desk",
+      "avatarUrl": null,
+      "bio": "जबलपुर के खेल, संस्कृति और आयोजनों की खबरें।",
+      "role": "समाचार डेस्क"
+    }
+  ],
+  "headerMenu": {
+    "id": "menu-header",
+    "placement": "header",
+    "items": [
+      {
+        "id": "nav-trending",
+        "label": "ट्रेंडिंग",
+        "type": "category",
+        "refId": "cat-trending",
+        "url": null,
+        "order": 1,
+        "isActive": true,
+        "openInNewTab": false,
+        "children": []
+      },
+      {
+        "id": "nav-crime",
+        "label": "अपराध",
+        "type": "category",
+        "refId": "cat-crime",
+        "url": null,
+        "order": 2,
+        "isActive": true,
+        "openInNewTab": false,
+        "children": []
+      },
+      {
+        "id": "nav-sports",
+        "label": "खेल",
+        "type": "category",
+        "refId": "cat-sports",
+        "url": null,
+        "order": 3,
+        "isActive": true,
+        "openInNewTab": false,
+        "children": []
+      },
+      {
+        "id": "nav-jabalpur",
+        "label": "जबलपुर",
+        "type": "location-mega",
+        "refId": "jabalpur",
+        "url": null,
+        "order": 4,
+        "isActive": true,
+        "openInNewTab": false,
+        "children": []
+      }
+    ]
+  },
+  "footer": {
+    "aboutText": "जबलपुर शहर और आसपास की स्थानीय खबरें।",
+    "columns": [
+      {
+        "title": "खबरें",
+        "links": [
+          {
+            "id": "footer-trending",
+            "label": "ट्रेंडिंग",
+            "type": "category",
+            "refId": "cat-trending",
+            "url": null,
+            "order": 1,
+            "isActive": true,
+            "openInNewTab": false,
+            "children": []
+          },
+          {
+            "id": "footer-crime",
+            "label": "अपराध",
+            "type": "category",
+            "refId": "cat-crime",
+            "url": null,
+            "order": 2,
+            "isActive": true,
+            "openInNewTab": false,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "जबलपुर",
+        "links": [
+          {
+            "id": "footer-city",
+            "label": "शहर की खबरें",
+            "type": "custom-link",
+            "refId": null,
+            "url": "/jabalpur",
+            "order": 1,
+            "isActive": true,
+            "openInNewTab": false,
+            "children": []
+          },
+          {
+            "id": "footer-videos",
+            "label": "वीडियो",
+            "type": "custom-link",
+            "refId": null,
+            "url": "/videos",
+            "order": 2,
+            "isActive": true,
+            "openInNewTab": false,
+            "children": []
+          }
+        ]
+      }
+    ],
+    "social": {
+      "facebook": null,
+      "instagram": null,
+      "youtube": null,
+      "x": null
+    },
+    "contact": {
+      "phone": null,
+      "email": null
+    },
+    "copyright": "© जबलपुर ब्रेकिंग"
+  },
+  "settings": {
+    "siteName": "जबलपुर ब्रेकिंग",
+    "logo": "/logo.png",
+    "theme": {
+      "primary": "#D10000",
+      "primaryDark": "#8F0000",
+      "primarySoft": "#FDECEC",
+      "ink": "#111111",
+      "muted": "#6B6B6B",
+      "line": "#E5E5E5",
+      "surface": "#FFFFFF",
+      "background": "#F6F6F6",
+      "darkBackground": "#0E0E10",
+      "darkCard": "#17171A"
+    },
+    "social": {
+      "facebook": null,
+      "instagram": null,
+      "youtube": null,
+      "x": null
+    },
+    "defaultSEO": {
+      "focusKeyword": "जबलपुर खबर",
+      "metaTitle": "जबलपुर ब्रेकिंग | स्थानीय खबरें",
+      "metaDescription": "जबलपुर शहर और आसपास की स्थानीय खबरें।",
+      "canonicalUrl": null,
+      "includeInSitemap": true,
+      "noindex": false,
+      "nofollow": false,
+      "showTOC": false,
+      "og": {
+        "title": "जबलपुर ब्रेकिंग",
+        "description": "जबलपुर शहर और आसपास की स्थानीय खबरें।",
+        "image": ""
+      },
+      "twitter": {
+        "title": "जबलपुर ब्रेकिंग",
+        "description": "जबलपुर शहर और आसपास की स्थानीय खबरें।",
+        "image": ""
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "page-about",
+      "title": "हमारे बारे में",
+      "slug": "about",
+      "status": "published",
+      "blocks": [],
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "हमारे बारे में | जबलपुर ब्रेकिंग",
+        "metaDescription": "जबलपुर ब्रेकिंग के बारे में जानकारी।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "हमारे बारे में",
+          "description": "जबलपुर ब्रेकिंग के बारे में जानकारी।",
+          "image": ""
+        },
+        "twitter": {
+          "title": "हमारे बारे में",
+          "description": "जबलपुर ब्रेकिंग के बारे में जानकारी।",
+          "image": ""
+        }
+      }
+    },
+    {
+      "id": "page-contact",
+      "title": "संपर्क",
+      "slug": "contact",
+      "status": "published",
+      "blocks": [],
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "संपर्क | जबलपुर ब्रेकिंग",
+        "metaDescription": "जबलपुर ब्रेकिंग से संपर्क करने की जानकारी।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "संपर्क",
+          "description": "जबलपुर ब्रेकिंग से संपर्क करने की जानकारी।",
+          "image": ""
+        },
+        "twitter": {
+          "title": "संपर्क",
+          "description": "जबलपुर ब्रेकिंग से संपर्क करने की जानकारी।",
+          "image": ""
+        }
+      }
+    },
+    {
+      "id": "page-privacy-policy",
+      "title": "गोपनीयता नीति",
+      "slug": "privacy-policy",
+      "status": "published",
+      "blocks": [],
+      "seo": {
+        "focusKeyword": "जबलपुर खबर",
+        "metaTitle": "गोपनीयता नीति | जबलपुर ब्रेकिंग",
+        "metaDescription": "पाठकों की गोपनीयता से जुड़ी जानकारी।",
+        "canonicalUrl": null,
+        "includeInSitemap": true,
+        "noindex": false,
+        "nofollow": false,
+        "showTOC": false,
+        "og": {
+          "title": "गोपनीयता नीति",
+          "description": "पाठकों की गोपनीयता से जुड़ी जानकारी।",
+          "image": ""
+        },
+        "twitter": {
+          "title": "गोपनीयता नीति",
+          "description": "पाठकों की गोपनीयता से जुड़ी जानकारी।",
+          "image": ""
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "med-1",
+      "url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+      "filename": "jabalpur-breaking-newsroom.jpg",
+      "folder": "news",
+      "alt": "जबलपुर शहर समाचार बुलेटिन",
+      "caption": "जबलपुर मुख्य समाचार डेस्क से सीधी रिपोर्ट",
+      "size": "420 KB",
+      "dimensions": "1200 × 800",
+      "uploadedAt": "2026-12-07T09:15:00+05:30",
+      "usedInCount": 4
+    },
+    {
+      "id": "med-2",
+      "url": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80",
+      "filename": "morning-newspaper-desk.jpg",
+      "folder": "news",
+      "alt": "सुबह की प्रमुख खबरें जबलपुर",
+      "caption": "जबलपुर शहर में सुबह की ताज़ा खबरें",
+      "size": "385 KB",
+      "dimensions": "1200 × 800",
+      "uploadedAt": "2026-12-06T16:40:00+05:30",
+      "usedInCount": 3
+    },
+    {
+      "id": "med-3",
+      "url": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80",
+      "filename": "mp-vidhansabha-politics.jpg",
+      "folder": "news",
+      "alt": "मध्य प्रदेश राजनीति और प्रशासन",
+      "caption": "राजनीतिक बैठक के दौरान प्रतिनिधि",
+      "size": "510 KB",
+      "dimensions": "1200 × 800",
+      "uploadedAt": "2026-12-05T11:20:00+05:30",
+      "usedInCount": 2
+    },
+    {
+      "id": "med-4",
+      "url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80",
+      "filename": "ranital-sports-stadium.jpg",
+      "folder": "news",
+      "alt": "रानीताल खेल मैदान जबलपुर",
+      "caption": "जिला स्तरीय खेल प्रतियोगिता",
+      "size": "340 KB",
+      "dimensions": "1200 × 800",
+      "uploadedAt": "2026-12-04T14:10:00+05:30",
+      "usedInCount": 5
+    },
+    {
+      "id": "med-5",
+      "url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+      "filename": "smart-city-jabalpur-meet.jpg",
+      "folder": "banners",
+      "alt": "जबलपुर स्मार्ट सिटी विकास बैठक",
+      "caption": "नगर निगम स्मार्ट सिटी समीक्षा",
+      "size": "460 KB",
+      "dimensions": "1200 × 800",
+      "uploadedAt": "2026-12-03T10:00:00+05:30",
+      "usedInCount": 1
+    },
+    {
+      "id": "med-6",
+      "url": "/logo.png",
+      "filename": "jb-jabalpur-breaking-logo.png",
+      "folder": "logos",
+      "alt": "JB Jabalpur Breaking Official Logo",
+      "caption": "Official JB Jabalpur Breaking Brand Logo",
+      "size": "68 KB",
+      "dimensions": "512 × 512",
+      "uploadedAt": "2026-12-01T08:00:00+05:30",
+      "usedInCount": 12
+    }
+  ],
+  "redirects": [
+    {
+      "id": "red-1",
+      "from": "/news/jabalpur-old-traffic-update",
+      "to": "/news/jabalpur-madan-mahal-flyover-traffic-update",
+      "type": 301,
+      "hits": 1420,
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": "red-2",
+      "from": "/category/crime",
+      "to": "/apradh",
+      "type": 301,
+      "hits": 890,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "red-3",
+      "from": "/live-tv",
+      "to": "/live",
+      "type": 302,
+      "hits": 312,
+      "createdAt": "2026-12-02"
+    }
+  ],
+  "ads": [
+    {
+      "id": "ad-1",
+      "name": "Top Leaderboard Banner — Winter Sale",
+      "slot": "header",
+      "imageUrl": "https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1200&q=80",
+      "targetUrl": "https://jabalpurbreaking.com/advertise",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isActive": true,
+      "impressions": 45200,
+      "clicks": 1240
+    },
+    {
+      "id": "ad-2",
+      "name": "Right Sidebar — Jabalpur Real Estate",
+      "slot": "sidebar",
+      "imageUrl": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80",
+      "targetUrl": "https://jabalpurbreaking.com/real-estate",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-15",
+      "isActive": true,
+      "impressions": 28900,
+      "clicks": 780
+    },
+    {
+      "id": "ad-3",
+      "name": "In-Article Native Slot — Education Fair",
+      "slot": "in-article",
+      "imageUrl": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80",
+      "targetUrl": "https://jabalpurbreaking.com/education",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-25",
+      "isActive": false,
+      "impressions": 9400,
+      "clicks": 210
+    },
+    {
+      "id": "ad-4",
+      "name": "Footer Strip — Local Business Directory",
+      "slot": "footer",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80",
+      "targetUrl": "https://jabalpurbreaking.com/directory",
+      "startDate": "2026-11-15",
+      "endDate": "2026-12-30",
+      "isActive": true,
+      "impressions": 18400,
+      "clicks": 430
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-1",
+      "name": "Aman Sharma",
+      "email": "aman@jabalpurbreaking.com",
+      "role": "admin",
+      "status": "active",
+      "avatarInitials": "AS",
+      "lastActive": "2 mins ago",
+      "articlesCount": 142
+    },
+    {
+      "id": "usr-2",
+      "name": "Priya Tiwari",
+      "email": "priya@jabalpurbreaking.com",
+      "role": "editor",
+      "status": "active",
+      "avatarInitials": "PT",
+      "lastActive": "18 mins ago",
+      "articlesCount": 98
+    },
+    {
+      "id": "usr-3",
+      "name": "Rahul Dubey",
+      "email": "rahul@jabalpurbreaking.com",
+      "role": "reporter",
+      "status": "active",
+      "avatarInitials": "RD",
+      "lastActive": "1 hour ago",
+      "articlesCount": 64
+    },
+    {
+      "id": "usr-4",
+      "name": "Neha Patel",
+      "email": "neha@jabalpurbreaking.com",
+      "role": "reporter",
+      "status": "invited",
+      "avatarInitials": "NP",
+      "lastActive": "Invited yesterday",
+      "articlesCount": 0
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "userId": "usr-1",
+      "userName": "Aman Sharma",
+      "userRole": "admin",
+      "action": "publish",
+      "targetType": "article",
+      "targetLabel": "मदन महल फ्लाईओवर पर नया ट्रैफिक प्लान लागू",
+      "details": "Published article and enabled Breaking ticker",
+      "timestamp": "2026-12-07 10:42"
+    },
+    {
+      "id": "log-2",
+      "userId": "usr-2",
+      "userName": "Priya Tiwari",
+      "userRole": "editor",
+      "action": "update",
+      "targetType": "menu",
+      "targetLabel": "Header Menu",
+      "details": "Reordered navigation items and updated location mega menu",
+      "timestamp": "2026-12-07 09:55"
+    },
+    {
+      "id": "log-3",
+      "userId": "usr-3",
+      "userName": "Rahul Dubey",
+      "userRole": "reporter",
+      "action": "create",
+      "targetType": "article",
+      "targetLabel": "गोरखपुर बाजार में अतिक्रमण हटाओ अभियान",
+      "details": "Submitted new draft for editorial review",
+      "timestamp": "2026-12-07 08:30"
+    },
+    {
+      "id": "log-4",
+      "userId": "usr-1",
+      "userName": "Aman Sharma",
+      "userRole": "admin",
+      "action": "settings",
+      "targetType": "settings",
+      "targetLabel": "Brand Theme & Red Accent",
+      "details": "Updated primary brand color to #dc2626",
+      "timestamp": "2026-12-06 19:15"
+    },
+    {
+      "id": "log-5",
+      "userId": "usr-2",
+      "userName": "Priya Tiwari",
+      "userRole": "editor",
+      "action": "create",
+      "targetType": "redirect",
+      "targetLabel": "/news/jabalpur-old-traffic-update",
+      "details": "Added 301 redirect rule",
+      "timestamp": "2026-12-06 16:05"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "rev-1",
+      "articleId": "art-1",
+      "savedAt": "Today, 10:35 AM",
+      "savedBy": "Aman Sharma",
+      "title": "जबलपुर में मदन महल फ्लाईओवर पर यातायात व्यवस्था में बड़ा बदलाव",
+      "contentHtml": "<p>जबलपुर शहर के सबसे व्यस्त मदन महल फ्लाईओवर पर यातायात सुगम बनाने के लिए नया रूट चार्ट जारी किया गया है।</p>",
+      "note": "Published revision"
+    },
+    {
+      "id": "rev-2",
+      "articleId": "art-1",
+      "savedAt": "Today, 09:50 AM",
+      "savedBy": "Priya Tiwari",
+      "title": "मदन महल फ्लाईओवर ट्रैफिक अपडेट: सुबह 9 बजे से नया नियम",
+      "contentHtml": "<p>यातायात पुलिस ने मदन महल और शास्त्री ब्रिज के बीच वाहनों के लिए नई लेन निर्धारित की है।</p>",
+      "note": "Copyedit & SEO pass"
+    },
+    {
+      "id": "rev-3",
+      "articleId": "art-1",
+      "savedAt": "Yesterday, 06:20 PM",
+      "savedBy": "Rahul Dubey",
+      "title": "मदन महल फ्लाईओवर पर नया ट्रैफिक प्लान",
+      "contentHtml": "<p>प्रारंभिक ड्राफ्ट रिपोर्ट।</p>",
+      "note": "Initial reporter draft"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1",
+      "title": "3 articles pending review",
+      "description": "Rahul Dubey submitted a story from Gorakhpur zone.",
+      "time": "12m ago",
+      "unread": true,
+      "href": "/admin/articles"
+    },
+    {
+      "id": "not-2",
+      "title": "Breaking news alert active",
+      "description": "Top announcement bar is live with 4 breaking items.",
+      "time": "45m ago",
+      "unread": true,
+      "href": "/admin/pages/home/edit"
+    },
+    {
+      "id": "not-3",
+      "title": "SEO score improved",
+      "description": "Average published article SEO score reached 89/100.",
+      "time": "3h ago",
+      "unread": false,
+      "href": "/admin/dashboard"
+    }
+  ]
+}
