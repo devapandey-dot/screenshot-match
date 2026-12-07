@@ -23,10 +23,11 @@ export function HeroGrid() {
   }
 
   const [lead, ...rest] = articles.data;
-  const leadCategory = categories.data?.find((item) => item.id === lead.categoryId);
+  const leadCategory = categories.data?.find((item) => item.id === lead?.categoryId);
 
   return (
     <section className="grid gap-4 lg:grid-cols-2">
+      {lead && (
       <Link
         to="/news/$slug"
         params={{ slug: lead.slug }}
@@ -53,6 +54,7 @@ export function HeroGrid() {
           </p>
         </div>
       </Link>
+      )}
       <div className="grid gap-4 sm:grid-cols-2">
         {rest.map((article) => (
           <ArticleCard key={article.id} article={article} categories={categories.data} size="small" />
@@ -143,7 +145,9 @@ export function CategoryBlock({ categorySlug }: { categorySlug: string }) {
         }
       />
       <div className="grid gap-4 md:grid-cols-2">
-        <ArticleCard article={lead} categories={categories.data} size="large" />
+        {lead && (
+          <ArticleCard article={lead} categories={categories.data} size="large" />
+        )}
         <div className="grid gap-4 sm:grid-cols-2">
           {rest.map((article) => (
             <ArticleCard key={article.id} article={article} categories={categories.data} size="small" />

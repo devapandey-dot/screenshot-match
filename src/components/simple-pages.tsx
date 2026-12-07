@@ -1,8 +1,8 @@
 import { Link, useParams } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { PublicLayout } from "@/components/public-layout";
-import { useArticles, useCategories } from "@/hooks/use-api";
-import { ArticleCard, ArticleCardSkeleton } from "@/components/article-card";
+import { useArticles, useCategories, usePage } from "@/hooks/use-api";
+import { ArticleCard, ArticleCardSkeleton, ArticleGrid } from "@/components/article-card";
 import { SectionHeading, EmptyState } from "@/components/section";
 
 function SimpleListing({

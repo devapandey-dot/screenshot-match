@@ -76,7 +76,7 @@ function TableOfContents({ html }: { html: string }) {
     const matches = [...html.matchAll(/<h([23])[^>]*>(.*?)<\/h\1>/g)];
     return matches.map((match) => ({
       level: Number(match[1]),
-      text: match[2].replace(/<[^>]+>/g, ""),
+      text: (match[2] ?? "").replace(/<[^>]+>/g, ""),
     }));
   }, [html]);
 
@@ -133,12 +133,13 @@ export function ArticlePage() {
   const areaNode = tree.data
     ?.flatMap((zone) => zone.children)
     .find((area) => area.id === data.location.areaId);
-  const related = useArticles({
-    categorySlug: category?.slug,
+  const relatedParams: Parameters<typeof useArticles>[0] = {
     excludeId: data.id,
     pageSize: 3,
     status: "published",
-  });
+    ...(category ? { categorySlug: category.slug } : {}),
+  };
+  const related = useArticles(relatedParams);
 
   return (
     <article>
@@ -146,7 +147,7 @@ export function ArticlePage() {
       <Breadcrumb
         items={[
           ...(category ? [{ label: category.name, href: `/${category.slug}` }] : []),
-          ...(areaNode ? [{ label: areaNode.name, href: `/jabalpur//${areaNode.slug}` }] : []),
+          ...(areaNode ? [{ label: areaNode.name, href: `/jabalpur/${areaNode.slug}` }] : []),
         ]}
       />
       {category && (

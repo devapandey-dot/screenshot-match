@@ -3,7 +3,7 @@ import { useLocationTree } from "@/hooks/use-api";
 
 export interface Crumb {
   label: string;
-  href?: string;
+  href?: string | undefined;
 }
 
 export function Breadcrumb({ items }: { items: Crumb[] }) {

@@ -8,7 +8,6 @@ function ZonePage() {
   const { zone } = Route.useParams();
   const tree = useLocationTree();
   const zoneNode = tree.data?.find((node) => node.slug === zone && node.type === "zone");
-
   if (tree.isLoading) {
     return (
       <PublicLayout>

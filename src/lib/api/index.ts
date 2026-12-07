@@ -24,7 +24,6 @@ function listArticles(params: ArticleListParams = {}) {
   const filtered = mockArticles.filter((article) => {
     if (params.status && article.status !== params.status) return false;
     if (params.categorySlug && article.categoryId !== category?.id) return false;
-    if (params.tagSlug && !tag?.id) return false;
     if (params.tagSlug && !article.tagIds.includes(tag.id)) return false;
     if (params.authorId && article.authorId !== params.authorId) return false;
     if (params.excludeId && article.id === params.excludeId) return false;

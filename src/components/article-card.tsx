@@ -24,7 +24,7 @@ export function ArticleCard({
   size = "small",
 }: {
   article: Article;
-  categories?: Category[];
+  categories?: Category[] | undefined;
   size?: "small" | "medium" | "large";
 }) {
   const category = categoryOf(article, categories);
@@ -57,7 +57,7 @@ export function ArticleCard({
   );
 }
 
-export function ArticleListRow({ article, categories }: { article: Article; categories?: Category[] }) {
+export function ArticleListRow({ article, categories }: { article: Article; categories?: Category[] | undefined }) {
   const category = categoryOf(article, categories);
   return (
     <Link
@@ -110,7 +110,7 @@ export function ArticleRowSkeleton() {
   );
 }
 
-export function ArticleGrid({ articles, categories }: { articles: Article[]; categories?: Category[] }) {
+export function ArticleGrid({ articles, categories }: { articles: Article[]; categories?: Category[] | undefined }) {
   return (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {articles.map((article) => (

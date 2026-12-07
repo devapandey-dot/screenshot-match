@@ -67,7 +67,7 @@ export function AdminLayout({ children }: { children: ReactNode }) {
                 {section.title}
               </p>
               {section.items.map((item) => {
-                const isActive = matchRoute({ to: item.to }, true) === true;
+                const isActive = Boolean(matchRoute({ to: item.to }));
                 return (
                 <Link
                   key={item.to}

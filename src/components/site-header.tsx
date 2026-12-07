@@ -212,6 +212,13 @@ function BreakingTicker() {
   );
 }
 
+function DateChip() {
+  // Render on client only: server and client can be in different timezones.
+  const [today, setToday] = useState<string | null>(null);
+  useEffect(() => setToday(todayInHindi()), []);
+  return <span>{today ?? ""}</span>;
+}
+
 export function Header() {
   const layout = useLayout();
   const theme = useTheme();
@@ -230,7 +237,7 @@ export function Header() {
     <header className="sticky top-0 z-40 bg-news-surface shadow-sm">
       <div className="hidden border-b border-news-line md:block">
         <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs text-news-muted">
-          <span>{todayInHindi()}</span>
+          <span><DateChip /></span>
           <div className="flex items-center gap-4">
             <span>जबलपुर: अधिकतम 31°C / न्यूनतम 18°C</span>
             <button onClick={theme.toggle} aria-label="थीम बदलें" className="hover:text-primary">

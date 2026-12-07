@@ -206,20 +206,20 @@ export interface ArticleSeed {
 }
 
 export interface ArticleListParams {
-  categorySlug?: string;
-  locationSlug?: string;
-  tagSlug?: string;
-  search?: string;
-  status?: ArticleStatus;
-  authorId?: string;
-  isBreaking?: boolean;
-  isFeatured?: boolean;
-  isTrending?: boolean;
-  excludeId?: string;
-  publishAfter?: string;
-  sort?: "latest" | "views";
-  page?: number;
-  pageSize?: number;
+  categorySlug?: string | undefined;
+  locationSlug?: string | undefined;
+  tagSlug?: string | undefined;
+  search?: string | undefined;
+  status?: ArticleStatus | undefined;
+  authorId?: string | undefined;
+  isBreaking?: boolean | undefined;
+  isFeatured?: boolean | undefined;
+  isTrending?: boolean | undefined;
+  excludeId?: string | undefined;
+  publishAfter?: string | undefined;
+  sort?: "latest" | "views" | undefined;
+  page?: number | undefined;
+  pageSize?: number | undefined;
 }
 
 export interface PaginatedResult<T> {
