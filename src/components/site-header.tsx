@@ -222,6 +222,7 @@ function DateChip() {
 export function Header() {
   const layout = useLayout();
   const theme = useTheme();
+  const breaking = useArticles({ isBreaking: true, pageSize: 6, status: "published" });
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -235,6 +236,16 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-news-surface shadow-sm">
+      <div className="flex items-center gap-3 overflow-hidden bg-primary px-4 py-1.5 text-xs font-semibold text-white">
+        <span className="shrink-0 border-e border-white/30 pe-3 uppercase tracking-wider">घोषणा</span>
+        <div className="min-w-0 flex-1 overflow-hidden">
+          <div className="whitespace-nowrap [animation:ticker_30s_linear_infinite]">
+            {(breaking.data?.length ? breaking.data : [{ id: "announcement", title: "जबलपुर की हर बड़ी खबर सबसे पहले पढ़ें — जबलपुर ब्रेकिंग" }]).map((article, index) => (
+              <span key={`${article.id}-${index}`} className="mx-6">{article.title}</span>
+            ))}
+          </div>
+        </div>
+      </div>
       <div className="hidden border-b border-news-line md:block">
         <div className="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 text-xs text-news-muted">
           <span><DateChip /></span>

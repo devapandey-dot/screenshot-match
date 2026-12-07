@@ -1,10 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AdminLayout } from "@/components/admin-layout";
+import { AdminArticlesList } from "@/components/admin-articles";
 
 export const Route = createFileRoute("/admin/articles/")({
-  component: () => (
-    <AdminLayout>
-      <h1 className="font-display text-xl font-bold text-foreground">आलेख</h1>
-    </AdminLayout>
-  ),
+  component: () => <AdminLayout><AdminArticlesList /></AdminLayout>,
 });

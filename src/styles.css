@@ -58,14 +58,14 @@
 :root {
   --radius: 4px;
   --radius-admin: 8px;
-  --brand: oklch(0.5405 0.2218 29.2);
-  --brand-dark: oklch(0.4082 0.1675 29.2);
-  --brand-soft: oklch(0.9566 0.0185 17.5);
+  --brand: #d10000;
+  --brand-dark: #8f0000;
+  --brand-soft: #fdecec;
   --ink: oklch(0.1776 0 89.9);
   --news-muted: oklch(0.5278 0 89.9);
   --news-line: oklch(0.9219 0 89.9);
   --news-surface: oklch(1 0 89.9);
-  --news-bg: oklch(0.9731 0 89.9);
+  --news-bg: #f6f6f6;
   --background: var(--news-bg);
   --foreground: var(--ink);
   --card: var(--news-surface);
@@ -102,9 +102,9 @@
 
 .dark {
   color-scheme: dark;
-  --brand: oklch(0.61 0.224 29.2);
-  --brand-dark: oklch(0.48 0.19 29.2);
-  --brand-soft: oklch(0.28 0.055 29.2);
+  --brand: #f04444;
+  --brand-dark: #c52b2b;
+  --brand-soft: #3a1b1d;
   --ink: oklch(0.94 0 89.9);
   --news-muted: oklch(0.72 0 89.9);
   --news-line: oklch(0.31 0.004 286);
