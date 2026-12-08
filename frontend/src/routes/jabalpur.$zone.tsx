@@ -30,7 +30,7 @@ function ZonePage() {
         <Link
           key={area.id}
           to="/jabalpur/$zone/$area"
-          params={{ zone: zone.slug, area: area.slug }}
+          params={{ zone, area: area.slug }}
           className="rounded-full border border-news-line bg-news-surface px-3 py-1 text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
         >
           {area.name}
