@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { useSearch } from "@tanstack/react-router";
-import { PublicLayout } from "@/components/public-layout";
 import { useArticles, useCategories, useLocationTree } from "@/hooks/use-api";
 import { ArticleGrid, ArticleGridSkeleton } from "@/components/article-card";
 import { SectionHeading, EmptyState } from "@/components/section";
@@ -33,7 +32,7 @@ export function SearchPage() {
   });
 
   return (
-    <PublicLayout>
+    <>
       <h1 className="font-display text-2xl font-bold text-foreground md:text-3xl">खोजें</h1>
       <div aria-hidden="true" className="mb-6 mt-2 h-1 w-20 rounded bg-primary" />
 
@@ -97,6 +96,6 @@ export function SearchPage() {
           <EmptyState title="कोई खबर नहीं मिली" hint="दूसरे शब्दों से खोजें या फ़िल्टर बदलें।" />
         )}
       </div>
-    </PublicLayout>
+    </>
   );
 }

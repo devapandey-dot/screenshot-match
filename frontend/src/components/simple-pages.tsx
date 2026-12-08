@@ -1,6 +1,4 @@
 import { Link, useParams } from "@tanstack/react-router";
-import type { ReactNode } from "react";
-import { PublicLayout } from "@/components/public-layout";
 import { useArticles, useCategories, usePage } from "@/hooks/use-api";
 import { ArticleCard, ArticleCardSkeleton, ArticleGrid } from "@/components/article-card";
 import { SectionHeading, EmptyState } from "@/components/section";
@@ -86,7 +84,7 @@ export function StaticPageView() {
   const page = usePage(pageSlug ?? "");
 
   return (
-    <PublicLayout>
+    <>
       {page.isLoading ? (
         <div className="space-y-4">
           <div className="h-8 w-64 animate-pulse rounded bg-muted" />
@@ -101,6 +99,6 @@ export function StaticPageView() {
       ) : (
         <EmptyState title="पेज नहीं मिला" />
       )}
-    </PublicLayout>
+    </>
   );
 }

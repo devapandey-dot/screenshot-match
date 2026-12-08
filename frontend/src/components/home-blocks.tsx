@@ -66,7 +66,7 @@ export function HeroGrid() {
 
   if (articles.isLoading || !articles.data) {
     return (
-      <section className="grid gap-6 lg:grid-cols-[240px_1fr_240px_260px]">
+      <section className="grid gap-5 sm:grid-cols-2 lg:grid-cols-[240px_1fr_240px_260px]">
         <div className="space-y-3">
           {Array.from({ length: 5 }, (_, i) => (
             <ArticleRowSkeleton key={i} />
@@ -94,9 +94,9 @@ export function HeroGrid() {
   const leadCategory = categories.data?.find((item) => item.id === lead?.categoryId);
 
   return (
-    <section className="grid gap-6 lg:grid-cols-[230px_minmax(0,1.4fr)_230px_260px]">
+    <section className="grid gap-5 sm:grid-cols-2 lg:grid-cols-[230px_minmax(0,1.4fr)_230px_260px]">
       {/* Left: Fresh stories list */}
-      <div className="flex flex-col">
+      <div className="flex flex-col sm:order-2 lg:order-none">
         <div className="mb-3 border-b-2 border-primary pb-2">
           <h2 className="font-display text-xl font-extrabold text-foreground">ताज़ा खबरें</h2>
           <p className="text-[10px] font-bold uppercase tracking-wider text-news-muted">
@@ -155,7 +155,7 @@ export function HeroGrid() {
         <Link
           to="/news/$slug"
           params={{ slug: lead.slug }}
-          className="group relative order-first flex min-h-[280px] overflow-hidden rounded bg-black lg:order-none lg:min-h-[500px]"
+          className="group relative order-first flex min-h-[280px] overflow-hidden rounded bg-black sm:col-span-2 lg:order-none lg:col-span-1 lg:min-h-[500px]"
         >
           <img
             src={lead.featuredImage.url}
@@ -181,7 +181,7 @@ export function HeroGrid() {
       )}
 
       {/* Middle-Right: 2 Stacked Medium Image Cards */}
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-5 sm:order-3 lg:order-none">
         {middleCards.map((article) => {
           const cat = categories.data?.find((c) => c.id === article.categoryId);
           return (
@@ -210,7 +210,7 @@ export function HeroGrid() {
       </div>
 
       {/* Far Right: Popular Sidebar Card */}
-      <div className="lg:order-none">
+      <div className="sm:order-4 lg:order-none">
         <h2 className="mb-3 border-b-2 border-primary pb-2 font-display text-xl font-extrabold text-foreground">
           लोकप्रिय
         </h2>
