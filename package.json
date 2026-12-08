@@ -2,8 +2,10 @@
   "name": "jabalpur-breaking",
   "private": true,
   "scripts": {
-    "install": "cd frontend && bun install",
-    "dev": "cd frontend && bun run dev",
-    "build:dev": "cd frontend && bun run build:dev"
+    "install": "npm --prefix frontend install --legacy-peer-deps",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "build:dev": "npm --prefix frontend run build:dev",
+    "preview": "npm --prefix frontend run preview"
   }
 }
