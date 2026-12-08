@@ -190,6 +190,72 @@ function MobileMegaAccordion() {
   );
 }
 
+function HeaderSearch() {
+  const navigate = useNavigate();
+  const [open, setOpen] = useState(false);
+  const [query, setQuery] = useState("");
+  const wrapRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onClick = (e: MouseEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const q = query.trim();
+    if (!q) return;
+    setOpen(false);
+    navigate({ to: "/search", search: { q } });
+  };
+
+  return (
+    <div ref={wrapRef} className="relative">
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        aria-label="खोजें"
+        aria-expanded={open}
+        className="flex h-8 w-8 items-center justify-center rounded border border-news-line text-foreground transition-colors hover:border-primary hover:text-primary"
+      >
+        <Search className="h-4 w-4" />
+      </button>
+      {open && (
+        <form
+          onSubmit={submit}
+          className="absolute end-0 top-full z-50 mt-2 flex w-64 items-center gap-2 rounded border border-news-line bg-news-surface p-2 shadow-lg md:w-80"
+        >
+          <input
+            autoFocus
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="खबर खोजें..."
+            className="h-9 min-w-0 flex-1 rounded bg-muted px-3 text-sm text-foreground outline-none focus:ring-1 focus:ring-primary"
+          />
+          <button
+            type="submit"
+            className="h-9 shrink-0 rounded bg-primary px-3 text-xs font-bold text-white transition-colors hover:bg-brand-dark"
+          >
+            खोजें
+          </button>
+        </form>
+      )}
+    </div>
+  );
+}
+
 function DateChip() {
   // Render on client only: server and client can be in different timezones.
   const [today, setToday] = useState<string | null>(null);
@@ -200,15 +266,10 @@ function DateChip() {
 export function Header() {
   const layout = useLayout();
   const theme = useTheme();
+  const navigate = useNavigate();
+  const [query, setQuery] = useState("");
   const breaking = useArticles({ isBreaking: true, pageSize: 6, status: "published" });
-  const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   const items = (layout.data?.headerMenu.items ?? []).filter((item) => item.isActive);
   const announcementItems: Array<{ id: string; slug: string; title: string }> = breaking.data?.length
@@ -249,98 +310,53 @@ export function Header() {
       {/* NewsWeek-Pro style header:
           - At top: Left (MENU + Search), Center (Logo), Right (Theme + My account + लाइव TV) + Nav row below
           - On scroll: Single compact row with Left-aligned Logo + Right-aligned Nav items */}
-      {scrolled ? (
-        <div className="bg-news-surface">
-          <div className="mx-auto flex h-14 max-w-[1400px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-            <div className="flex items-center gap-3">
-              <button
-                onClick={() => setMobileOpen(true)}
-                aria-label="मेनू खोलें"
-                className="inline-flex items-center text-foreground hover:text-primary md:hidden"
-              >
-                <MenuIcon className="h-5 w-5 text-primary" />
-              </button>
-              <Link to="/" aria-label="जबलपुर ब्रेकिंग होम" className="shrink-0">
-                <Logo size="sm" />
-              </Link>
-            </div>
-            <nav className="hidden items-center gap-1 rounded bg-primary px-2 py-0.5 text-white md:flex">
-              {items.map((item) => (
-                <NavItem key={item.id} item={item} />
-              ))}
-            </nav>
-            <div className="flex items-center gap-2 md:hidden">
-              <Link
-                to="/live"
-                className="flex items-center gap-1 rounded bg-primary px-2.5 py-1 text-[11px] font-bold text-white"
-              >
-                लाइव TV
-              </Link>
-            </div>
+      <div className="bg-gradient-to-b from-red-50/80 to-news-surface dark:from-red-950/35 dark:to-news-surface">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center gap-4 px-4 py-0 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-start gap-4">
+            <button
+              onClick={() => setMobileOpen(true)}
+              aria-label="मेनू खोलें"
+              className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-foreground hover:text-primary"
+            >
+              <span className="hidden sm:inline">MENU</span>
+              <MenuIcon className="h-5 w-5 text-primary" />
+            </button>
+            <Link to="/" aria-label="जबलपुर ब्रेकिंग होम" className="shrink-0 md:hidden">
+              <Logo size="sm" />
+            </Link>
+          </div>
+
+          <Link to="/" aria-label="जबलपुर ब्रेकिंग होम" className="hidden justify-self-center md:block">
+            <Logo size="lg" />
+          </Link>
+
+          <div className="flex items-center justify-end gap-2 sm:gap-3">
+            <HeaderSearch />
+            <button
+              onClick={theme.toggle}
+              aria-label="थीम बदलें"
+              className="flex h-8 w-8 items-center justify-center rounded border border-news-line text-foreground transition-colors hover:border-primary hover:text-primary"
+            >
+              {theme.dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </button>
+            <Link
+              to="/admin/login"
+              className="hidden items-center gap-1.5 text-xs font-semibold text-foreground transition-colors hover:text-primary md:inline-flex"
+            >
+              मेरा खाता
+            </Link>
           </div>
         </div>
-      ) : (
-        <>
-          <div className="bg-gradient-to-b from-red-50/80 to-news-surface dark:from-red-950/35 dark:to-news-surface">
-            <div className="mx-auto grid max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center gap-4 px-4 py-0 transition-all sm:px-6 lg:px-8">
-              <div className="flex items-center justify-start gap-4">
-                <button
-                  onClick={() => setMobileOpen(true)}
-                  aria-label="मेनू खोलें"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-foreground hover:text-primary"
-                >
-                  <span className="hidden sm:inline">MENU</span>
-                  <MenuIcon className="h-5 w-5 text-primary" />
-                </button>
-                <Link
-                  to="/search"
-                  aria-label="खोजें"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-foreground transition-colors hover:text-primary"
-                >
-                  <span className="hidden sm:inline">Search</span>
-                  <Search className="h-4 w-4" />
-                </Link>
-              </div>
+      </div>
 
-              <Link to="/" aria-label="जबलपुर ब्रेकिंग होम" className="justify-self-center">
-                <Logo size="lg" />
-              </Link>
-
-              <div className="flex items-center justify-end gap-2 sm:gap-3">
-                <button
-                  onClick={theme.toggle}
-                  aria-label="थीम बदलें"
-                  className="flex h-8 w-8 items-center justify-center rounded border border-news-line text-foreground transition-colors hover:border-primary hover:text-primary"
-                >
-                  {theme.dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-                </button>
-                <Link
-                  to="/admin/login"
-                  className="hidden items-center gap-1.5 text-xs font-semibold text-foreground transition-colors hover:text-primary md:inline-flex"
-                >
-                  मेरा खाता
-                </Link>
-                <Link
-                  to="/live"
-                  className="flex items-center gap-1.5 rounded bg-primary px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-white shadow-sm transition-colors hover:bg-primary-dark"
-                >
-                  <span className="h-2 w-2 animate-pulse rounded-full bg-white" />
-                  लाइव TV
-                </Link>
-              </div>
-            </div>
-          </div>
-
-          {/* Centered Horizontal Category Nav (Bold Red Bar) */}
-          <nav className="hidden bg-primary text-white shadow-inner md:block">
-            <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-center gap-1 px-4 py-1 sm:px-6 lg:px-8">
-              {items.map((item) => (
-                <NavItem key={item.id} item={item} />
-              ))}
-            </div>
-          </nav>
-        </>
-      )}
+      {/* Centered Horizontal Category Nav (Bold Red Bar) */}
+      <nav className="hidden bg-primary text-white shadow-inner md:block">
+        <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-center gap-1 px-4 py-1 sm:px-6 lg:px-8">
+          {items.map((item) => (
+            <NavItem key={item.id} item={item} />
+          ))}
+        </div>
+      </nav>
       {mobileOpen && (
         <div className="fixed inset-0 z-50 flex">
           <div className="fixed inset-0 bg-black/50" onClick={() => setMobileOpen(false)} />
@@ -364,7 +380,31 @@ export function Header() {
                   </Link>
                 ))}
                 <MobileMegaAccordion />
-                <div className="mt-4 border-t border-news-line pt-3">
+                <div className="mt-4 space-y-2 border-t border-news-line pt-3">
+                  <form
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      const q = query.trim();
+                      if (!q) return;
+                      setMobileOpen(false);
+                      navigate({ to: "/search", search: { q } });
+                    }}
+                    className="flex items-center gap-2"
+                  >
+                    <input
+                      type="search"
+                      value={query}
+                      onChange={(e) => setQuery(e.target.value)}
+                      placeholder="खबर खोजें..."
+                      className="h-9 min-w-0 flex-1 rounded border border-news-line bg-news-surface px-3 text-sm text-foreground outline-none focus:border-primary"
+                    />
+                    <button
+                      type="submit"
+                      className="h-9 shrink-0 rounded bg-primary px-3 text-xs font-bold text-white"
+                    >
+                      खोजें
+                    </button>
+                  </form>
                   <Link
                     to="/admin/login"
                     onClick={() => setMobileOpen(false)}

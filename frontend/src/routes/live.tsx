@@ -1,11 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { PublicLayout } from "@/components/public-layout";
-import { LivePage } from "@/components/simple-pages";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/live")({
-  component: () => (
-    <PublicLayout>
-      <LivePage />
-    </PublicLayout>
-  ),
+  beforeLoad: () => {
+    throw redirect({ to: "/", replace: true });
+  },
 });

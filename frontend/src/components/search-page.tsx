@@ -1,14 +1,20 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useSearch } from "@tanstack/react-router";
 import { PublicLayout } from "@/components/public-layout";
 import { useArticles, useCategories, useLocationTree } from "@/hooks/use-api";
 import { ArticleGrid, ArticleGridSkeleton } from "@/components/article-card";
 import { SectionHeading, EmptyState } from "@/components/section";
 
 export function SearchPage() {
-  const [search, setSearch] = useState("");
+  const urlQuery = useSearch({ strict: false }) as { q?: string };
+  const [search, setSearch] = useState(typeof urlQuery.q === "string" ? urlQuery.q : "");
   const [categorySlug, setCategorySlug] = useState("");
   const [locationSlug, setLocationSlug] = useState("");
   const [days, setDays] = useState("");
+
+  useEffect(() => {
+    if (typeof urlQuery.q === "string") setSearch(urlQuery.q);
+  }, [urlQuery.q]);
 
   const categories = useCategories();
   const tree = useLocationTree();
@@ -31,7 +37,7 @@ export function SearchPage() {
       <h1 className="font-display text-2xl font-bold text-foreground md:text-3xl">खोजें</h1>
       <div aria-hidden="true" className="mb-6 mt-2 h-1 w-20 rounded bg-primary" />
 
-      <div className="grid gap-3 md:grid-cols-[2fr_1fr_1fr_1fr]">
+      <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-[2fr_1fr_1fr_1fr]">
         <input
           type="search"
           value={search}

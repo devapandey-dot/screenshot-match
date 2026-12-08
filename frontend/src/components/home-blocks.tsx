@@ -150,12 +150,12 @@ export function HeroGrid() {
         </div>
       </div>
 
-      {/* Center: Tall Featured Hero Card */}
+      {/* Center: Tall Featured Hero Card (leads the page on mobile) */}
       {lead && (
         <Link
           to="/news/$slug"
           params={{ slug: lead.slug }}
-          className="group relative flex min-h-[380px] overflow-hidden rounded bg-black lg:min-h-[500px]"
+          className="group relative order-first flex min-h-[280px] overflow-hidden rounded bg-black lg:order-none lg:min-h-[500px]"
         >
           <img
             src={lead.featuredImage.url}
@@ -210,7 +210,7 @@ export function HeroGrid() {
       </div>
 
       {/* Far Right: Popular Sidebar Card */}
-      <div>
+      <div className="lg:order-none">
         <h2 className="mb-3 border-b-2 border-primary pb-2 font-display text-xl font-extrabold text-foreground">
           लोकप्रिय
         </h2>
