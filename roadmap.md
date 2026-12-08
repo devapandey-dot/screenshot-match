@@ -1,0 +1,4 @@
+- [ ] Replace homepage announcement ticker and stabilize scroll behavior in the header.
+- [ ] Improve homepage hero alignment and verify home sections use fetched, editable content.
+- [ ] Replace hardcoded dashboard metrics/charts with values derived from application data.
+- [ ] Verify desktop/mobile homepage and dashboard flows, then recheck build diagnostics.
