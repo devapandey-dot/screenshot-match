@@ -1,0 +1,9 @@
+{
+  "name": "jabalpur-breaking",
+  "private": true,
+  "scripts": {
+    "install": "cd frontend && bun install",
+    "dev": "cd frontend && bun run dev",
+    "build:dev": "cd frontend && bun run build:dev"
+  }
+}

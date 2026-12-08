@@ -1,0 +1,1 @@
+- Keep root lifecycle scripts delegating to `frontend/`, because the runnable app and its package scripts live in that subdirectory.
