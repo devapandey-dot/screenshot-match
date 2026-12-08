@@ -1,1 +1,2 @@
 - Keep root lifecycle scripts delegating to `frontend/`, because the runnable app and its package scripts live in that subdirectory.
+- Configure Vite to emit into root `dist/`, because deployment checks and serves that folder.
